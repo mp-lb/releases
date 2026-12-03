@@ -1,11 +1,11 @@
-version: 0.1.48
+version: 0.1.49
 files:
-- url: https://github.com/mp-lb/releases/releases/download/berth-desktop-v0.1.48/Berth-arm64.zip
-  sha512: xmqa49lLK2nN42KO36ICf5yVTSJ0jwfKu9P3kMzLdAjLoBhx8J1p2cPAz68ppyOgQRhy4wkNsyTRy0Eo8LWvCA==
-  size: 144313947
-- url: https://github.com/mp-lb/releases/releases/download/berth-desktop-v0.1.48/Berth-arm64.dmg
-  sha512: o8n6wZQNAidqMgJ59QfieZvSqjdR2CGRNwN2BKcYmbWY5PyWXvDSWopIo7iAfn5n5UdYvmhhL2leWtGOLE8Zxg==
-  size: 149220461
-path: https://github.com/mp-lb/releases/releases/download/berth-desktop-v0.1.48/Berth-arm64.zip
-sha512: xmqa49lLK2nN42KO36ICf5yVTSJ0jwfKu9P3kMzLdAjLoBhx8J1p2cPAz68ppyOgQRhy4wkNsyTRy0Eo8LWvCA==
-releaseDate: '2026-11-27T09:18:56.062Z'
+- url: https://github.com/mp-lb/releases/releases/download/berth-desktop-v0.1.49/berth-arm64.zip
+  sha512: Fn6Yq22v0j64S4VycLUhWkGwcKhfd8Jvyi5C8UMJoBpHf9M283dlHJzwMEvwPv5R6Dpuslh1OY3ztYRKblcg2Q==
+  size: 144314069
+- url: https://github.com/mp-lb/releases/releases/download/berth-desktop-v0.1.49/berth-arm64.dmg
+  sha512: GtzqaHXdLs5kfTABn3SLAaCTsn9PAbr/lIqYNNbnD5TApQrG4/0QjKt4to541OOtuHAbj+jgU4yX+X0w2123SA==
+  size: 149221323
+path: https://github.com/mp-lb/releases/releases/download/berth-desktop-v0.1.49/berth-arm64.zip
+sha512: Fn6Yq22v0j64S4VycLUhWkGwcKhfd8Jvyi5C8UMJoBpHf9M283dlHJzwMEvwPv5R6Dpuslh1OY3ztYRKblcg2Q==
+releaseDate: '2026-12-03T06:51:28.679Z'
