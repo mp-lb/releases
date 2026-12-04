@@ -1,11 +1,11 @@
-version: 0.1.93
+version: 0.1.94
 files:
-- url: https://github.com/mp-lb/releases/releases/download/simplcode-desktop-v0.1.93/simplcode-linux-amd64.deb
-  size: 116190484
-  sha512: LUQEmHY8JnrLtxZDLjlGXktOwhjOFAboHhvM8ZpxnrTkZOvyZrHhbpfV2kHBifUWbkTkz5OkH5S5vsAxQKoxBw==
-- url: https://github.com/mp-lb/releases/releases/download/simplcode-desktop-v0.1.93/simplcode-linux-x86_64.rpm
-  size: 99018997
-  sha512: 8qrQZwfawMJOSnyJOSjgfp19fNB6U/votS7GvcykV76rnLRYyUYbLF0ssWxu94wNRMJEDh1N5ILC90wKMom/jg==
-path: https://github.com/mp-lb/releases/releases/download/simplcode-desktop-v0.1.93/simplcode-linux-amd64.deb
-sha512: LUQEmHY8JnrLtxZDLjlGXktOwhjOFAboHhvM8ZpxnrTkZOvyZrHhbpfV2kHBifUWbkTkz5OkH5S5vsAxQKoxBw==
-releaseDate: 2026-12-04 16:57:19.122000+00:00
+- url: https://github.com/mp-lb/releases/releases/download/simplcode-desktop-v0.1.94/simplcode-linux-amd64.deb
+  size: 116168068
+  sha512: t0MTfVR3THbVyIR6T7UlfQ3aeEqHoRifrrqdt2wRehCG1S8gxt1mT9+wP5dfPwpkJ4osWwPju/ITqkP1ylrUrw==
+- url: https://github.com/mp-lb/releases/releases/download/simplcode-desktop-v0.1.94/simplcode-linux-x86_64.rpm
+  size: 99020353
+  sha512: c0VcBe5p6kYj/riYw58k9W4VVcKwPVLNjSHbaryZtJijpZPmD1nAEQ9pyjeWgHtWxi8kogaQQcLeftAuV3JLsg==
+path: https://github.com/mp-lb/releases/releases/download/simplcode-desktop-v0.1.94/simplcode-linux-amd64.deb
+sha512: t0MTfVR3THbVyIR6T7UlfQ3aeEqHoRifrrqdt2wRehCG1S8gxt1mT9+wP5dfPwpkJ4osWwPju/ITqkP1ylrUrw==
+releaseDate: 2026-12-04 17:07:36.788000+00:00
