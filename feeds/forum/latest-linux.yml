@@ -1,11 +1,11 @@
-version: 1.1.28
+version: 1.1.29
 files:
-- url: https://github.com/mp-lb/releases/releases/download/forum-desktop-v1.1.28/forum-linux-amd64.deb
-  size: 111098592
-  sha512: xJB+yWBW4wsUJjylguWuREHH+Yu1owssc7FldLU/kKrOxElUsoUFmEbBvixs7paOCsYJUWQbAwiiIKejn9nPkw==
-- url: https://github.com/mp-lb/releases/releases/download/forum-desktop-v1.1.28/forum-linux-x86_64.rpm
-  size: 100280913
-  sha512: yMMcAL/o24tMg769IEIDUPfGN50wtnMH2qLkGDUhN7liG3IaGgcnd95/j9HqBufzJUpvHQKFS38q9/jOsuNaKw==
-path: https://github.com/mp-lb/releases/releases/download/forum-desktop-v1.1.28/forum-linux-amd64.deb
-sha512: xJB+yWBW4wsUJjylguWuREHH+Yu1owssc7FldLU/kKrOxElUsoUFmEbBvixs7paOCsYJUWQbAwiiIKejn9nPkw==
-releaseDate: 2026-12-03 06:46:57.492000+00:00
+- url: https://github.com/mp-lb/releases/releases/download/forum-desktop-v1.1.29/forum-linux-amd64.deb
+  size: 110835352
+  sha512: Zakv++KXupBKERE5dRVKigio1SnGxIKZi4TCeij5h7dL8zaHdy/iXunxIXNGnZPUVnDJ3JfZCt0nDuhdtkPMmA==
+- url: https://github.com/mp-lb/releases/releases/download/forum-desktop-v1.1.29/forum-linux-x86_64.rpm
+  size: 100284145
+  sha512: oclSZRywUZwY2Eah7A0xZBHHc+4dwG8TTCsS0AyfrUucROOaaSDxrMRZPWEzphEjdfq2cNlXPslQ0lzVse7uxg==
+path: https://github.com/mp-lb/releases/releases/download/forum-desktop-v1.1.29/forum-linux-amd64.deb
+sha512: Zakv++KXupBKERE5dRVKigio1SnGxIKZi4TCeij5h7dL8zaHdy/iXunxIXNGnZPUVnDJ3JfZCt0nDuhdtkPMmA==
+releaseDate: 2026-12-04 13:44:43.433000+00:00
