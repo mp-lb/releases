@@ -1,11 +1,11 @@
-version: 0.1.49
+version: 0.1.50
 files:
-- url: https://github.com/mp-lb/releases/releases/download/berth-desktop-v0.1.49/berth-linux-amd64.deb
-  size: 112736580
-  sha512: RLwxYcp75f8vWezRjHLxxrirsyr6ogJp2AuPZl1xL0wiQTnATj03WR6vR94PvXbBT2EeM4T01WbnTAeR1Li+WQ==
-- url: https://github.com/mp-lb/releases/releases/download/berth-desktop-v0.1.49/berth-linux-x86_64.rpm
-  size: 97567809
-  sha512: 0iUgGiHzJTRPrSGO0hvt1NgO1h4xs5Og1zINffx/eT5g4eSAdz+lWM6MLetc1dpkslm1hruBKnNvTPVb6Qpeuw==
-path: https://github.com/mp-lb/releases/releases/download/berth-desktop-v0.1.49/berth-linux-amd64.deb
-sha512: RLwxYcp75f8vWezRjHLxxrirsyr6ogJp2AuPZl1xL0wiQTnATj03WR6vR94PvXbBT2EeM4T01WbnTAeR1Li+WQ==
-releaseDate: 2026-12-03 06:49:55.054000+00:00
+- url: https://github.com/mp-lb/releases/releases/download/berth-desktop-v0.1.50/berth-linux-amd64.deb
+  size: 112462712
+  sha512: nF00Qe0tfBcvn+LbO6NF9prK7N21Ewp4dTrzIX/6FVbij2JPEIAG4q1GppPB6z/PLobIRRQ7McoTpTS6gum1Bw==
+- url: https://github.com/mp-lb/releases/releases/download/berth-desktop-v0.1.50/berth-linux-x86_64.rpm
+  size: 97561053
+  sha512: ORvfU7rqjVzLLGY7fx6CX28g6SZcdF8vaDbv0NRR6JhQLoUXzbRcLYBl81tTRcV1VL0KwIoLCOZQ45m6X2QV1A==
+path: https://github.com/mp-lb/releases/releases/download/berth-desktop-v0.1.50/berth-linux-amd64.deb
+sha512: nF00Qe0tfBcvn+LbO6NF9prK7N21Ewp4dTrzIX/6FVbij2JPEIAG4q1GppPB6z/PLobIRRQ7McoTpTS6gum1Bw==
+releaseDate: 2026-12-04 13:44:51.845000+00:00
