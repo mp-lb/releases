@@ -1,11 +1,11 @@
-version: 0.1.105
+version: 0.1.106
 files:
-- url: https://github.com/mp-lb/releases/releases/download/simplcode-desktop-v0.1.105/simplcode-arm64.zip
-  sha512: 9SMZipAQVIx93PxcvILm4F49MeL/SYY/0UxiqTAf6u2lRbfn2FR2F2jpvvap/DLHjXY9fvmymYbq/7dljuSjCA==
-  size: 142397952
-- url: https://github.com/mp-lb/releases/releases/download/simplcode-desktop-v0.1.105/simplcode-arm64.dmg
-  sha512: aN4kqI2jJ3mLYxICZTrU31jpIPs2jW30i4lJFzQ4LUDvwQJ3poq2ZyN+rO9alaATXdqIg3jNYGoF6C3eXWjMLA==
-  size: 147688010
-path: https://github.com/mp-lb/releases/releases/download/simplcode-desktop-v0.1.105/simplcode-arm64.zip
-sha512: 9SMZipAQVIx93PxcvILm4F49MeL/SYY/0UxiqTAf6u2lRbfn2FR2F2jpvvap/DLHjXY9fvmymYbq/7dljuSjCA==
-releaseDate: '2026-12-05T10:19:11.742Z'
+- url: https://github.com/mp-lb/releases/releases/download/simplcode-desktop-v0.1.106/simplcode-arm64.zip
+  sha512: kl97rC3vklJrJDFiaYkrxpTYuiX5qkIx7LUiT3D63QLaf75qVT6O8wKxRDEswOyuCHdcQlb8W8yl+VWykHBmZQ==
+  size: 142398045
+- url: https://github.com/mp-lb/releases/releases/download/simplcode-desktop-v0.1.106/simplcode-arm64.dmg
+  sha512: 4DXxzRRdZixoaW63Aa4Q2s8EfFqkeoHjW4Q0+dG7hVOAZNc2SucQhyQIo2gTsek59/Mlt8A/6GuYmAYO55RQjA==
+  size: 147696835
+path: https://github.com/mp-lb/releases/releases/download/simplcode-desktop-v0.1.106/simplcode-arm64.zip
+sha512: kl97rC3vklJrJDFiaYkrxpTYuiX5qkIx7LUiT3D63QLaf75qVT6O8wKxRDEswOyuCHdcQlb8W8yl+VWykHBmZQ==
+releaseDate: '2026-12-05T10:25:10.061Z'

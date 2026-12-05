@@ -1,14 +1,14 @@
 {
   "assets": {
-    "latest-linux.yml": "https://github.com/mp-lb/releases/releases/download/simplcode-desktop-v0.1.105/latest-linux.yml",
-    "latest-mac.yml": "https://github.com/mp-lb/releases/releases/download/simplcode-desktop-v0.1.105/latest-mac.yml",
-    "simplcode-arm64.dmg": "https://github.com/mp-lb/releases/releases/download/simplcode-desktop-v0.1.105/simplcode-arm64.dmg",
-    "simplcode-arm64.zip": "https://github.com/mp-lb/releases/releases/download/simplcode-desktop-v0.1.105/simplcode-arm64.zip",
-    "simplcode-linux-amd64.deb": "https://github.com/mp-lb/releases/releases/download/simplcode-desktop-v0.1.105/simplcode-linux-amd64.deb",
-    "simplcode-linux-x86_64.rpm": "https://github.com/mp-lb/releases/releases/download/simplcode-desktop-v0.1.105/simplcode-linux-x86_64.rpm",
-    "simplcode-windows-x64.exe": "https://github.com/mp-lb/releases/releases/download/simplcode-desktop-v0.1.105/simplcode-windows-x64.exe"
+    "latest-linux.yml": "https://github.com/mp-lb/releases/releases/download/simplcode-desktop-v0.1.106/latest-linux.yml",
+    "latest-mac.yml": "https://github.com/mp-lb/releases/releases/download/simplcode-desktop-v0.1.106/latest-mac.yml",
+    "simplcode-arm64.dmg": "https://github.com/mp-lb/releases/releases/download/simplcode-desktop-v0.1.106/simplcode-arm64.dmg",
+    "simplcode-arm64.zip": "https://github.com/mp-lb/releases/releases/download/simplcode-desktop-v0.1.106/simplcode-arm64.zip",
+    "simplcode-linux-amd64.deb": "https://github.com/mp-lb/releases/releases/download/simplcode-desktop-v0.1.106/simplcode-linux-amd64.deb",
+    "simplcode-linux-x86_64.rpm": "https://github.com/mp-lb/releases/releases/download/simplcode-desktop-v0.1.106/simplcode-linux-x86_64.rpm",
+    "simplcode-windows-x64.exe": "https://github.com/mp-lb/releases/releases/download/simplcode-desktop-v0.1.106/simplcode-windows-x64.exe"
   },
-  "tag": "simplcode-desktop-v0.1.105",
-  "url": "https://github.com/mp-lb/releases/releases/tag/simplcode-desktop-v0.1.105",
-  "version": "0.1.105"
+  "tag": "simplcode-desktop-v0.1.106",
+  "url": "https://github.com/mp-lb/releases/releases/tag/simplcode-desktop-v0.1.106",
+  "version": "0.1.106"
 }
