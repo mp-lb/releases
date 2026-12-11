@@ -1,11 +1,11 @@
-version: 0.1.279
+version: 0.1.280
 files:
-- url: https://github.com/mp-lb/releases/releases/download/simplkode-desktop-v0.1.279/simplkode-linux-amd64.deb
-  size: 116215936
-  sha512: T5o/sbP+qFOYHTbyK8qf/JHYm0mL8FAW3MK/uvospZonIYtQ+l0NimgFFy1nodj4f3wfbd4uceOElzZytVA8aA==
-- url: https://github.com/mp-lb/releases/releases/download/simplkode-desktop-v0.1.279/simplkode-linux-x86_64.rpm
-  size: 99142433
-  sha512: 0lUa6KA1CpyMNQ6dQT29lRu0i8J57HDs1ROdtKarXB3tNAKfS/Du87EcIjetScY620PUTsddjvnBEvDcpZn9hg==
-path: https://github.com/mp-lb/releases/releases/download/simplkode-desktop-v0.1.279/simplkode-linux-amd64.deb
-sha512: T5o/sbP+qFOYHTbyK8qf/JHYm0mL8FAW3MK/uvospZonIYtQ+l0NimgFFy1nodj4f3wfbd4uceOElzZytVA8aA==
-releaseDate: 2026-12-11 14:27:24.754000+00:00
+- url: https://github.com/mp-lb/releases/releases/download/simplkode-desktop-v0.1.280/simplkode-linux-amd64.deb
+  size: 116231168
+  sha512: guL4qkqB6twol0VL/rTOwnxlqHnVR4UK0QP+m48Vb6x8anBEUInnzUyKQSFqtRqGvlasF0udDp1Ll3RdLP+SaQ==
+- url: https://github.com/mp-lb/releases/releases/download/simplkode-desktop-v0.1.280/simplkode-linux-x86_64.rpm
+  size: 99132793
+  sha512: 3T9DcGXWG5W1aGw5aEZSJgKMyyAXq6CATe2Xtf421ii889MGBl/a8GDB8RX6hlF+Krq5/whKJRf+uKoGWosufQ==
+path: https://github.com/mp-lb/releases/releases/download/simplkode-desktop-v0.1.280/simplkode-linux-amd64.deb
+sha512: guL4qkqB6twol0VL/rTOwnxlqHnVR4UK0QP+m48Vb6x8anBEUInnzUyKQSFqtRqGvlasF0udDp1Ll3RdLP+SaQ==
+releaseDate: 2026-12-11 17:56:13.262000+00:00
