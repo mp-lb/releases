@@ -1,14 +1,14 @@
 {
   "assets": {
-    "forum-arm64.dmg": "https://github.com/mp-lb/releases/releases/download/forum-desktop-v1.1.78/forum-arm64.dmg",
-    "forum-arm64.zip": "https://github.com/mp-lb/releases/releases/download/forum-desktop-v1.1.78/forum-arm64.zip",
-    "forum-linux-amd64.deb": "https://github.com/mp-lb/releases/releases/download/forum-desktop-v1.1.78/forum-linux-amd64.deb",
-    "forum-linux-x86_64.rpm": "https://github.com/mp-lb/releases/releases/download/forum-desktop-v1.1.78/forum-linux-x86_64.rpm",
-    "forum-windows-x64.exe": "https://github.com/mp-lb/releases/releases/download/forum-desktop-v1.1.78/forum-windows-x64.exe",
-    "latest-linux.yml": "https://github.com/mp-lb/releases/releases/download/forum-desktop-v1.1.78/latest-linux.yml",
-    "latest-mac.yml": "https://github.com/mp-lb/releases/releases/download/forum-desktop-v1.1.78/latest-mac.yml"
+    "forum-arm64.dmg": "https://github.com/mp-lb/releases/releases/download/forum-desktop-v1.1.86/forum-arm64.dmg",
+    "forum-arm64.zip": "https://github.com/mp-lb/releases/releases/download/forum-desktop-v1.1.86/forum-arm64.zip",
+    "forum-linux-amd64.deb": "https://github.com/mp-lb/releases/releases/download/forum-desktop-v1.1.86/forum-linux-amd64.deb",
+    "forum-linux-x86_64.rpm": "https://github.com/mp-lb/releases/releases/download/forum-desktop-v1.1.86/forum-linux-x86_64.rpm",
+    "forum-windows-x64.exe": "https://github.com/mp-lb/releases/releases/download/forum-desktop-v1.1.86/forum-windows-x64.exe",
+    "latest-linux.yml": "https://github.com/mp-lb/releases/releases/download/forum-desktop-v1.1.86/latest-linux.yml",
+    "latest-mac.yml": "https://github.com/mp-lb/releases/releases/download/forum-desktop-v1.1.86/latest-mac.yml"
   },
-  "tag": "forum-desktop-v1.1.78",
-  "url": "https://github.com/mp-lb/releases/releases/tag/forum-desktop-v1.1.78",
-  "version": "1.1.78"
+  "tag": "forum-desktop-v1.1.86",
+  "url": "https://github.com/mp-lb/releases/releases/tag/forum-desktop-v1.1.86",
+  "version": "1.1.86"
 }
