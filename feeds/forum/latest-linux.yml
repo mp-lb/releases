@@ -1,11 +1,11 @@
-version: 1.1.133
+version: 1.1.134
 files:
-- url: https://github.com/mp-lb/releases/releases/download/forum-desktop-v1.1.133/forum-linux-amd64.deb
-  size: 108001536
-  sha512: p7+LRHv/cXv2nPMZWnDVXRAZ8S5UaI+gWL5m+emvG67KMs6zGX+N7W4W/fMXY8GFDZpZL3kWB8zWWq0hqXnLpw==
-- url: https://github.com/mp-lb/releases/releases/download/forum-desktop-v1.1.133/forum-linux-x86_64.rpm
-  size: 97152221
-  sha512: acfr6U53oqNC07zfnrLucvb1Eu9T6yr0CqkI2uVWjRzPNe8fenxdifWRyO2bqhlWueu8O1s+w/OMUk89HDp3uQ==
-path: https://github.com/mp-lb/releases/releases/download/forum-desktop-v1.1.133/forum-linux-amd64.deb
-sha512: p7+LRHv/cXv2nPMZWnDVXRAZ8S5UaI+gWL5m+emvG67KMs6zGX+N7W4W/fMXY8GFDZpZL3kWB8zWWq0hqXnLpw==
-releaseDate: 2026-12-12 20:19:40.773000+00:00
+- url: https://github.com/mp-lb/releases/releases/download/forum-desktop-v1.1.134/forum-linux-amd64.deb
+  size: 107984548
+  sha512: 11Dqicx+XKKZEzhRnSeb7gxWyusAz5QVZ3TiAYXLVaFgHnZpnLbQ7XvsAb2U4Fz2nhgO4+5l7ZDtlujQOtFOGQ==
+- url: https://github.com/mp-lb/releases/releases/download/forum-desktop-v1.1.134/forum-linux-x86_64.rpm
+  size: 97154053
+  sha512: HmhQWHEOO92E8GUPI7qUaIBZQ5R+RWth7z7DIYJ4EEe7fj98kExiBKbmgH+9x422iD7s+pp+JcFifWA+inqyJg==
+path: https://github.com/mp-lb/releases/releases/download/forum-desktop-v1.1.134/forum-linux-amd64.deb
+sha512: 11Dqicx+XKKZEzhRnSeb7gxWyusAz5QVZ3TiAYXLVaFgHnZpnLbQ7XvsAb2U4Fz2nhgO4+5l7ZDtlujQOtFOGQ==
+releaseDate: 2026-12-12 20:26:23.008000+00:00
