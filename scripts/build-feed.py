@@ -1,4 +1,8 @@
-"""Build Electron's per-app generic feed from a public MapLab release."""
+"""Build an app's update feed from a public MapLab release.
+
+Electron apps ship electron-updater manifests (latest-*.yml); Tauri apps ship
+one latest.json. Both list asset names, which become download URLs here.
+"""
 import argparse
 import json
 import os
@@ -10,7 +14,8 @@ from urllib.request import Request, urlopen
 import yaml
 
 REPOSITORY = "mp-lb/releases"
-MANIFESTS = ("latest-linux.yml", "latest-mac.yml")
+ELECTRON_MANIFESTS = ("latest-linux.yml", "latest-mac.yml")
+TAURI_MANIFEST = "latest.json"
 
 
 def fetch(url):
@@ -44,19 +49,29 @@ def build_feed(app, version, destination):
         if asset["state"] == "uploaded"
     }
 
-    for suffix in (".dmg", ".zip", ".deb", ".rpm", ".exe"):
+    tauri = TAURI_MANIFEST in assets
+    updates = ".app.tar.gz" if tauri else ".zip"
+    for suffix in (".dmg", updates, ".deb", ".rpm", ".exe"):
         if not any(name.endswith(suffix) for name in assets):
             raise ValueError(f"{tag} is missing an uploaded {suffix} installer")
 
     manifests = {}
-    for filename in MANIFESTS:
-        manifest = yaml.safe_load(fetch(assets[filename]))
+    if tauri:
+        manifest = json.loads(fetch(assets[TAURI_MANIFEST]))
         if manifest["version"] != version:
-            raise ValueError(f"{filename} does not match release {tag}")
-        for entry in manifest["files"]:
+            raise ValueError(f"{TAURI_MANIFEST} does not match release {tag}")
+        for entry in manifest["platforms"].values():
             entry["url"] = assets[entry["url"]]
-        manifest["path"] = assets[manifest["path"]]
-        manifests[filename] = yaml.safe_dump(manifest, sort_keys=False)
+        manifests[TAURI_MANIFEST] = json.dumps(manifest, indent=2) + "\n"
+    else:
+        for filename in ELECTRON_MANIFESTS:
+            manifest = yaml.safe_load(fetch(assets[filename]))
+            if manifest["version"] != version:
+                raise ValueError(f"{filename} does not match release {tag}")
+            for entry in manifest["files"]:
+                entry["url"] = assets[entry["url"]]
+            manifest["path"] = assets[manifest["path"]]
+            manifests[filename] = yaml.safe_dump(manifest, sort_keys=False)
 
     output = destination / app
     output.mkdir(parents=True, exist_ok=True)

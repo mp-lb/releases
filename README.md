@@ -5,5 +5,7 @@ Public installer storage for MapLab desktop apps. Release tags are
 update manifests for a single app.
 
 Each application has a feed at `feeds/<app>/`. Its `release.json` points to the
-current release and its update manifests link to those specific release assets.
+current release and its update manifests link to those specific release assets:
+`latest-mac.yml` and `latest-linux.yml` for Electron apps, `latest.json` for
+Tauri apps.
 Publish the complete release before updating the app's feed.
