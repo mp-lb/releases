@@ -1,11 +1,11 @@
-version: 1.1.112
+version: 1.1.116
 files:
-- url: https://github.com/mp-lb/releases/releases/download/forum-desktop-v1.1.112/forum-arm64.zip
-  sha512: eEEJZCU75ac+bScu17fi+f2/XhRfFsZ8KdqKLH3sAhRbXDJmOh+PTcAT5zgLCgGq3+RI8uzprJVjPA8DXAYDGQ==
-  size: 132587375
-- url: https://github.com/mp-lb/releases/releases/download/forum-desktop-v1.1.112/forum-arm64.dmg
-  sha512: Xw+SZHQmOx4VVyjn3s2wQwBLtm08/RdyJFVKkXtpzeQ5i0bunV4GSVCsiJbud7kWSbRi0Qdhp8Feq3lrhHJxvw==
-  size: 137097167
-path: https://github.com/mp-lb/releases/releases/download/forum-desktop-v1.1.112/forum-arm64.zip
-sha512: eEEJZCU75ac+bScu17fi+f2/XhRfFsZ8KdqKLH3sAhRbXDJmOh+PTcAT5zgLCgGq3+RI8uzprJVjPA8DXAYDGQ==
-releaseDate: '2026-12-12T17:41:01.686Z'
+- url: https://github.com/mp-lb/releases/releases/download/forum-desktop-v1.1.116/forum-arm64.zip
+  sha512: AELTVkSvGiQToQaf2ja8IdXT7s/72IcZKP2WlGHFgQAquyimO+HEx99BnkyPe7JjCUolYrStmk7kee1YxREA0A==
+  size: 132587376
+- url: https://github.com/mp-lb/releases/releases/download/forum-desktop-v1.1.116/forum-arm64.dmg
+  sha512: yHmqORIfdYqnecAS4jitfNWbUtycfB+ya3h9WwQdmVs+LO24u6VTL6ScV9vALF0onqJk1f1qcUBLn1DX70ntNg==
+  size: 137096950
+path: https://github.com/mp-lb/releases/releases/download/forum-desktop-v1.1.116/forum-arm64.zip
+sha512: AELTVkSvGiQToQaf2ja8IdXT7s/72IcZKP2WlGHFgQAquyimO+HEx99BnkyPe7JjCUolYrStmk7kee1YxREA0A==
+releaseDate: '2026-12-12T19:18:52.818Z'
