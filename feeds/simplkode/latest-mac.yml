@@ -1,11 +1,11 @@
-version: 0.1.311
+version: 0.1.313
 files:
-- url: https://github.com/mp-lb/releases/releases/download/simplkode-desktop-v0.1.311/simplkode-arm64.zip
-  sha512: GlynZkPV2NexgztidDjPy/+aZ7elJiGuL+qorrNBoB8Xo7465YwbNTVx/4VPjPFwOJJAb+oufGjHnyJd7VW2NQ==
+- url: https://github.com/mp-lb/releases/releases/download/simplkode-desktop-v0.1.313/simplkode-arm64.zip
+  sha512: GakVoADNVa96n7jzjZhQhZx8jLdwI1U918zKdULqIKJXK9iosks8CbWKzFx5zBW4ltselYGd2RHiNXh6uSYAzg==
   size: 141518911
-- url: https://github.com/mp-lb/releases/releases/download/simplkode-desktop-v0.1.311/simplkode-arm64.dmg
-  sha512: AsU8AJukS9g1ZfAsoj2faabYzfcmTQY3ygPs+qt2M3OfhcOMHzWFimuQd6ns8AmueZpuJkEJXTLI5CLb4TF+dw==
-  size: 146717148
-path: https://github.com/mp-lb/releases/releases/download/simplkode-desktop-v0.1.311/simplkode-arm64.zip
-sha512: GlynZkPV2NexgztidDjPy/+aZ7elJiGuL+qorrNBoB8Xo7465YwbNTVx/4VPjPFwOJJAb+oufGjHnyJd7VW2NQ==
-releaseDate: '2026-12-12T19:47:52.296Z'
+- url: https://github.com/mp-lb/releases/releases/download/simplkode-desktop-v0.1.313/simplkode-arm64.dmg
+  sha512: msBt1QdFSTm0ln0y5lTVNCqrmJmUtFCfZBNfdkH1NTwLi6ICzwoATvwgDrsQ8iW/ZBk5rkHcChAby/SpUP4Dig==
+  size: 146719568
+path: https://github.com/mp-lb/releases/releases/download/simplkode-desktop-v0.1.313/simplkode-arm64.zip
+sha512: GakVoADNVa96n7jzjZhQhZx8jLdwI1U918zKdULqIKJXK9iosks8CbWKzFx5zBW4ltselYGd2RHiNXh6uSYAzg==
+releaseDate: '2026-12-12T20:10:24.337Z'
