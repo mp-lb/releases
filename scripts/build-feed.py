@@ -1,7 +1,8 @@
 """Build an app's update feed from a public MapLab release.
 
-Electron apps ship electron-updater manifests (latest-*.yml); Tauri apps ship
-one latest.json. Both list asset names, which become download URLs here.
+Electron apps ship electron-updater manifests (latest-mac.yml, and one
+latest-linux*.yml per Linux architecture); Tauri apps ship one latest.json.
+Both list asset names, which become download URLs here.
 """
 import argparse
 import json
@@ -14,7 +15,7 @@ from urllib.request import Request, urlopen
 import yaml
 
 REPOSITORY = "mp-lb/releases"
-ELECTRON_MANIFESTS = ("latest-linux.yml", "latest-mac.yml")
+REQUIRED_ELECTRON_MANIFESTS = ("latest-linux.yml", "latest-mac.yml")
 TAURI_MANIFEST = "latest.json"
 
 
@@ -64,7 +65,13 @@ def build_feed(app, version, destination):
             entry["url"] = assets[entry["url"]]
         manifests[TAURI_MANIFEST] = json.dumps(manifest, indent=2) + "\n"
     else:
-        for filename in ELECTRON_MANIFESTS:
+        missing = [name for name in REQUIRED_ELECTRON_MANIFESTS if name not in assets]
+        if missing:
+            raise ValueError(f"{tag} is missing {', '.join(missing)}")
+        electron_manifests = sorted(
+            name for name in assets if re.fullmatch(r"latest-[a-z0-9-]+\.yml", name)
+        )
+        for filename in electron_manifests:
             manifest = yaml.safe_load(fetch(assets[filename]))
             if manifest["version"] != version:
                 raise ValueError(f"{filename} does not match release {tag}")
