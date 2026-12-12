@@ -32,6 +32,7 @@ jobs:
         env:
           APP_SLUG: ${{ inputs.app || github.event.client_payload.app }}
           DESKTOP_VERSION: ${{ inputs.version || github.event.client_payload.version }}
+          GITHUB_TOKEN: ${{ github.token }}
         run: |
           set -euo pipefail
           python scripts/build-feed.py "$APP_SLUG" "$DESKTOP_VERSION"

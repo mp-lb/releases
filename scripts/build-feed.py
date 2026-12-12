@@ -1,6 +1,7 @@
 """Build Electron's per-app generic feed from a public MapLab release."""
 import argparse
 import json
+import os
 import re
 from pathlib import Path
 from urllib.parse import quote
@@ -13,7 +14,11 @@ MANIFESTS = ("latest-linux.yml", "latest-mac.yml")
 
 
 def fetch(url):
-    with urlopen(Request(url, headers={"Accept": "application/vnd.github+json"}), timeout=30) as response:
+    headers = {"Accept": "application/vnd.github+json"}
+    # Anonymous API calls share a small limit with every job on the runner.
+    if url.startswith("https://api.github.com/") and os.environ.get("GITHUB_TOKEN"):
+        headers["Authorization"] = f"Bearer {os.environ['GITHUB_TOKEN']}"
+    with urlopen(Request(url, headers=headers), timeout=30) as response:
         return response.read()
 
 
