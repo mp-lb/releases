@@ -1,14 +1,14 @@
 {
   "assets": {
-    "latest-linux.yml": "https://github.com/mp-lb/releases/releases/download/simplkode-desktop-v0.1.301/latest-linux.yml",
-    "latest-mac.yml": "https://github.com/mp-lb/releases/releases/download/simplkode-desktop-v0.1.301/latest-mac.yml",
-    "simplkode-arm64.dmg": "https://github.com/mp-lb/releases/releases/download/simplkode-desktop-v0.1.301/simplkode-arm64.dmg",
-    "simplkode-arm64.zip": "https://github.com/mp-lb/releases/releases/download/simplkode-desktop-v0.1.301/simplkode-arm64.zip",
-    "simplkode-linux-amd64.deb": "https://github.com/mp-lb/releases/releases/download/simplkode-desktop-v0.1.301/simplkode-linux-amd64.deb",
-    "simplkode-linux-x86_64.rpm": "https://github.com/mp-lb/releases/releases/download/simplkode-desktop-v0.1.301/simplkode-linux-x86_64.rpm",
-    "simplkode-windows-x64.exe": "https://github.com/mp-lb/releases/releases/download/simplkode-desktop-v0.1.301/simplkode-windows-x64.exe"
+    "latest-linux.yml": "https://github.com/mp-lb/releases/releases/download/simplkode-desktop-v0.1.302/latest-linux.yml",
+    "latest-mac.yml": "https://github.com/mp-lb/releases/releases/download/simplkode-desktop-v0.1.302/latest-mac.yml",
+    "simplkode-arm64.dmg": "https://github.com/mp-lb/releases/releases/download/simplkode-desktop-v0.1.302/simplkode-arm64.dmg",
+    "simplkode-arm64.zip": "https://github.com/mp-lb/releases/releases/download/simplkode-desktop-v0.1.302/simplkode-arm64.zip",
+    "simplkode-linux-amd64.deb": "https://github.com/mp-lb/releases/releases/download/simplkode-desktop-v0.1.302/simplkode-linux-amd64.deb",
+    "simplkode-linux-x86_64.rpm": "https://github.com/mp-lb/releases/releases/download/simplkode-desktop-v0.1.302/simplkode-linux-x86_64.rpm",
+    "simplkode-windows-x64.exe": "https://github.com/mp-lb/releases/releases/download/simplkode-desktop-v0.1.302/simplkode-windows-x64.exe"
   },
-  "tag": "simplkode-desktop-v0.1.301",
-  "url": "https://github.com/mp-lb/releases/releases/tag/simplkode-desktop-v0.1.301",
-  "version": "0.1.301"
+  "tag": "simplkode-desktop-v0.1.302",
+  "url": "https://github.com/mp-lb/releases/releases/tag/simplkode-desktop-v0.1.302",
+  "version": "0.1.302"
 }
