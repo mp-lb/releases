@@ -1,17 +1,17 @@
-version: 1.1.169
+version: 1.1.185
 files:
-- url: https://github.com/mp-lb/releases/releases/download/forum-desktop-v1.1.169/forum-x64.zip
-  sha512: +2tfD+aqbIMdnTTgUCybb7rH/6M1+4dMG3VDIlXzIVlieHubIMNTeY2RsPdMDw9BlzO5ngNO6qUZzZ08crWILw==
-  size: 139188830
-- url: https://github.com/mp-lb/releases/releases/download/forum-desktop-v1.1.169/forum-arm64.zip
-  sha512: J8seKCdZQAxcTMhVAus4yrWG20O4mzqB+ODXyoVqTVOLtKuddypdGJ8VuUQ3YpaOBRzUGqjFLH9DjRyL5nVSaw==
-  size: 132594119
-- url: https://github.com/mp-lb/releases/releases/download/forum-desktop-v1.1.169/forum-x64.dmg
-  sha512: E0y6bYi2+nLTp9tJDsQL8gTLhua/1B76kSrq2GH2zvx5W85j4Tv+u+Nbf6fevlyGYu0014iukDBoFFBmyRB/8w==
-  size: 143693059
-- url: https://github.com/mp-lb/releases/releases/download/forum-desktop-v1.1.169/forum-arm64.dmg
-  sha512: aSQ0Kua490Dn+hQa2XgK4CAVyxzCAp0jmvagLttXwet/82p+SdcPJnsJQyVYm4GrIvu2wPYY+E/7I54XHg5PMw==
-  size: 137103566
-path: https://github.com/mp-lb/releases/releases/download/forum-desktop-v1.1.169/forum-x64.zip
-sha512: +2tfD+aqbIMdnTTgUCybb7rH/6M1+4dMG3VDIlXzIVlieHubIMNTeY2RsPdMDw9BlzO5ngNO6qUZzZ08crWILw==
-releaseDate: '2026-12-13T22:48:23.237Z'
+- url: https://github.com/mp-lb/releases/releases/download/forum-desktop-v1.1.185/forum-x64.zip
+  sha512: gFYHHzGrshQ3J5z8Wovi9cY1svuaqxj//+eWCwn4ybAHiosn9SRjTV1f8UvlPEIDRRvGejlHi+Fh+S+oSunBDA==
+  size: 139189184
+- url: https://github.com/mp-lb/releases/releases/download/forum-desktop-v1.1.185/forum-arm64.zip
+  sha512: 0NATJRc+EMa7uzaL7Hh3EqGPGkqkvE7KipCSAK7S+II1GMnTsNo5JXmqWwv7OVxISFcjmDTMRDL3wZKBa1yP9A==
+  size: 132594502
+- url: https://github.com/mp-lb/releases/releases/download/forum-desktop-v1.1.185/forum-x64.dmg
+  sha512: Mk7HcY+qOydCMq8fXcqAGU4CFr+QiyZGEMPm6lSw1Ny/xPNqetI88VgJwyivG5wCA+xDfP3YJpjYOadCQF2SWw==
+  size: 143686326
+- url: https://github.com/mp-lb/releases/releases/download/forum-desktop-v1.1.185/forum-arm64.dmg
+  sha512: YLD4NCCbA0FQsCAREXlcF1Mg3NaZE+TBQuhbgxBfJ4AxFSbqlSp/eXqetJIsmH8y9UnkHmHXRwhAaw/lZvuMVA==
+  size: 137099076
+path: https://github.com/mp-lb/releases/releases/download/forum-desktop-v1.1.185/forum-x64.zip
+sha512: gFYHHzGrshQ3J5z8Wovi9cY1svuaqxj//+eWCwn4ybAHiosn9SRjTV1f8UvlPEIDRRvGejlHi+Fh+S+oSunBDA==
+releaseDate: '2026-12-15T23:28:12.792Z'
