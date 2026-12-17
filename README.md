@@ -10,13 +10,18 @@ current release and its update manifests link to those specific release assets:
 apps, `latest.json` for Tauri apps.
 Publish the complete release before updating the app's feed.
 
-## Signed RPMs
+## Install on Linux
 
-RPM packages are signed with MAP Lab's Linux packages key,
-[`keys/linux-signing-key.asc`](keys/linux-signing-key.asc) (fingerprint
-`7752 B543 F59A CA28 F244  CD1A 19C4 CD92 221B 4CA9`). To verify a download:
+Follow the [Linux installation and verification guide](https://mplb.dev/linux.html)
+for RPM, DEB and AppImage on x64 and ARM64.
 
-```sh
-sudo rpm --import https://raw.githubusercontent.com/mp-lb/releases/main/keys/linux-signing-key.asc
-rpm -K <app>-linux-x86_64.rpm
+MAP Lab signs RPMs with [this public key](keys/linux-signing-key.asc).
+Compare its full fingerprint before importing it.
+
+```text
+7752 B543 F59A CA28 F244 CD1A 19C4 CD92 221B 4CA9
 ```
+
+Importing the key grants system-wide trust to packages signed by MAP Lab.
+Only import it if you accept that. If an update reports `NOKEY`, cancel the
+prompt and follow the guide. Stop if the signature or digest check fails.
