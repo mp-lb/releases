@@ -1,15 +1,15 @@
-version: 1.1.212
+version: 1.1.214
 files:
-- url: https://github.com/mp-lb/releases/releases/download/forum-desktop-v1.1.212/forum-linux-amd64.deb
-  size: 108004580
-  sha512: 2wV3rvCl0LbmArIzV1KzxJRqpPxob5ThatF6kcnnv13yprDNXXIu8EpQBfrCgaWv6lfLcRgUUO2plPleMKlsaQ==
-- url: https://github.com/mp-lb/releases/releases/download/forum-desktop-v1.1.212/forum-linux-x86_64.rpm
-  size: 97154177
-  sha512: 6WTbcqOwwbPu7Q5BmoWD3I2VHNXxoNQw7naRzj35vwKNOtt2CDw7oWZwJbD5kxGCiTTiFDALPaJdiFU1gcy6+A==
-- url: https://github.com/mp-lb/releases/releases/download/forum-desktop-v1.1.212/forum-linux-x86_64.AppImage
-  size: 134887480
-  sha512: 04kU0LVW6lWdxTBvNHCE7rozaeG/8i+afMZzoTcrEjbBfYHWDp2nB+LF3VIy4Ugzy7kmRz64JOMZOfynalNqHQ==
-  blockMapSize: 141388
-path: https://github.com/mp-lb/releases/releases/download/forum-desktop-v1.1.212/forum-linux-amd64.deb
-sha512: 2wV3rvCl0LbmArIzV1KzxJRqpPxob5ThatF6kcnnv13yprDNXXIu8EpQBfrCgaWv6lfLcRgUUO2plPleMKlsaQ==
-releaseDate: 2026-12-17 07:20:03.750000+00:00
+- url: https://github.com/mp-lb/releases/releases/download/forum-desktop-v1.1.214/forum-linux-amd64.deb
+  size: 107702368
+  sha512: XE1QnGWYtCFrwvmo++vDc9oAEFA22RN3/pPQPE6seFYL0DWw8RVIY20KoXqr+DzavxQ2Pf2jqK4dm3GDPcOd6A==
+- url: https://github.com/mp-lb/releases/releases/download/forum-desktop-v1.1.214/forum-linux-x86_64.rpm
+  size: 97132841
+  sha512: JrupiXvXQ/8rtkMVDMZm+0pfCBC2KNxlM/AIvxjAeD/33e9rwX1elStiQ114v8+pqHXpUDZzIMKGHTHbFOSsng==
+- url: https://github.com/mp-lb/releases/releases/download/forum-desktop-v1.1.214/forum-linux-x86_64.AppImage
+  size: 134887510
+  sha512: XkNNrxckS9QrubhcLLo72WROT/2L0M/9vc9tNUSJMyb4l5TsUGN25naYPSkCchkO+0qRlnOGJNSuXGxEJ4U+nA==
+  blockMapSize: 141418
+path: https://github.com/mp-lb/releases/releases/download/forum-desktop-v1.1.214/forum-linux-amd64.deb
+sha512: XE1QnGWYtCFrwvmo++vDc9oAEFA22RN3/pPQPE6seFYL0DWw8RVIY20KoXqr+DzavxQ2Pf2jqK4dm3GDPcOd6A==
+releaseDate: 2026-12-17 07:56:26.343000+00:00
