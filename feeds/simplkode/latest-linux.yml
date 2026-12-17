@@ -1,15 +1,15 @@
-version: 0.1.385
+version: 0.1.386
 files:
-- url: https://github.com/mp-lb/releases/releases/download/simplkode-desktop-v0.1.385/simplkode-linux-amd64.deb
-  size: 115481448
-  sha512: IGfjG0JYdhAk9ogBb4xgkdXXIc8EgTbOW3elU3tMxr2eyGeo7bI/aKvS+IGA07GJhyqH1iaaCL2wse6BUD2viA==
-- url: https://github.com/mp-lb/releases/releases/download/simplkode-desktop-v0.1.385/simplkode-linux-x86_64.rpm
-  size: 98376593
-  sha512: R75LQo1axKaUnyCMBzGZRZaQOpNPBj9e2m04RXa5oyoQyyfrf7hBXptS5IZnDQqASSHkpwFsk+F0AYfgoiO7Iw==
-- url: https://github.com/mp-lb/releases/releases/download/simplkode-desktop-v0.1.385/simplkode-linux-x86_64.AppImage
-  size: 145047377
-  sha512: 0QhQQhz5XwHsmjrfVERRPUjS3r8lYoD7i4i3arEwsRrPm3yx4GP5BPRLgUaZ3dGxe3X0e5w/hphKsrsfIPpTGw==
-  blockMapSize: 151397
-path: https://github.com/mp-lb/releases/releases/download/simplkode-desktop-v0.1.385/simplkode-linux-amd64.deb
-sha512: IGfjG0JYdhAk9ogBb4xgkdXXIc8EgTbOW3elU3tMxr2eyGeo7bI/aKvS+IGA07GJhyqH1iaaCL2wse6BUD2viA==
-releaseDate: 2026-12-17 22:46:24.135000+00:00
+- url: https://github.com/mp-lb/releases/releases/download/simplkode-desktop-v0.1.386/simplkode-linux-amd64.deb
+  size: 115789344
+  sha512: MUWMgtpGu61PXGGUjM7aMxQrIhQwfjJHcDqBPIZJFEjb25jrAJLNMPaPUjOf8tZtT+GcuKHYDXDuaec5Sfrdug==
+- url: https://github.com/mp-lb/releases/releases/download/simplkode-desktop-v0.1.386/simplkode-linux-x86_64.rpm
+  size: 98388917
+  sha512: 113SciRJgp/zMS4GFNwlRgeG+PMdfSsEY9ZJqZPFxx7HbFHU4FYDiaT01ZwMjIXGfSDt4fahrFBF+AFBQ4HQpg==
+- url: https://github.com/mp-lb/releases/releases/download/simplkode-desktop-v0.1.386/simplkode-linux-x86_64.AppImage
+  size: 145047373
+  sha512: tMW4mUKgJLMuojRTSClPKS+P6QGwIIq3iy/ht2cwyYwOcL5Mlnv5yKK5wgEdokQRIXTWn/PPs2zGfvK2GmoXHg==
+  blockMapSize: 151393
+path: https://github.com/mp-lb/releases/releases/download/simplkode-desktop-v0.1.386/simplkode-linux-amd64.deb
+sha512: MUWMgtpGu61PXGGUjM7aMxQrIhQwfjJHcDqBPIZJFEjb25jrAJLNMPaPUjOf8tZtT+GcuKHYDXDuaec5Sfrdug==
+releaseDate: 2026-12-17 22:58:12.356000+00:00
