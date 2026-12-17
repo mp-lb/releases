@@ -1,21 +1,21 @@
 {
   "assets": {
-    "latest-linux-arm64.yml": "https://github.com/mp-lb/releases/releases/download/simplkode-desktop-v0.1.383/latest-linux-arm64.yml",
-    "latest-linux.yml": "https://github.com/mp-lb/releases/releases/download/simplkode-desktop-v0.1.383/latest-linux.yml",
-    "latest-mac.yml": "https://github.com/mp-lb/releases/releases/download/simplkode-desktop-v0.1.383/latest-mac.yml",
-    "simplkode-arm64.dmg": "https://github.com/mp-lb/releases/releases/download/simplkode-desktop-v0.1.383/simplkode-arm64.dmg",
-    "simplkode-arm64.zip": "https://github.com/mp-lb/releases/releases/download/simplkode-desktop-v0.1.383/simplkode-arm64.zip",
-    "simplkode-linux-aarch64.AppImage": "https://github.com/mp-lb/releases/releases/download/simplkode-desktop-v0.1.383/simplkode-linux-aarch64.AppImage",
-    "simplkode-linux-aarch64.rpm": "https://github.com/mp-lb/releases/releases/download/simplkode-desktop-v0.1.383/simplkode-linux-aarch64.rpm",
-    "simplkode-linux-amd64.deb": "https://github.com/mp-lb/releases/releases/download/simplkode-desktop-v0.1.383/simplkode-linux-amd64.deb",
-    "simplkode-linux-arm64.deb": "https://github.com/mp-lb/releases/releases/download/simplkode-desktop-v0.1.383/simplkode-linux-arm64.deb",
-    "simplkode-linux-x86_64.AppImage": "https://github.com/mp-lb/releases/releases/download/simplkode-desktop-v0.1.383/simplkode-linux-x86_64.AppImage",
-    "simplkode-linux-x86_64.rpm": "https://github.com/mp-lb/releases/releases/download/simplkode-desktop-v0.1.383/simplkode-linux-x86_64.rpm",
-    "simplkode-windows-x64.exe": "https://github.com/mp-lb/releases/releases/download/simplkode-desktop-v0.1.383/simplkode-windows-x64.exe",
-    "simplkode-x64.dmg": "https://github.com/mp-lb/releases/releases/download/simplkode-desktop-v0.1.383/simplkode-x64.dmg",
-    "simplkode-x64.zip": "https://github.com/mp-lb/releases/releases/download/simplkode-desktop-v0.1.383/simplkode-x64.zip"
+    "latest-linux-arm64.yml": "https://github.com/mp-lb/releases/releases/download/simplkode-desktop-v0.1.384/latest-linux-arm64.yml",
+    "latest-linux.yml": "https://github.com/mp-lb/releases/releases/download/simplkode-desktop-v0.1.384/latest-linux.yml",
+    "latest-mac.yml": "https://github.com/mp-lb/releases/releases/download/simplkode-desktop-v0.1.384/latest-mac.yml",
+    "simplkode-arm64.dmg": "https://github.com/mp-lb/releases/releases/download/simplkode-desktop-v0.1.384/simplkode-arm64.dmg",
+    "simplkode-arm64.zip": "https://github.com/mp-lb/releases/releases/download/simplkode-desktop-v0.1.384/simplkode-arm64.zip",
+    "simplkode-linux-aarch64.AppImage": "https://github.com/mp-lb/releases/releases/download/simplkode-desktop-v0.1.384/simplkode-linux-aarch64.AppImage",
+    "simplkode-linux-aarch64.rpm": "https://github.com/mp-lb/releases/releases/download/simplkode-desktop-v0.1.384/simplkode-linux-aarch64.rpm",
+    "simplkode-linux-amd64.deb": "https://github.com/mp-lb/releases/releases/download/simplkode-desktop-v0.1.384/simplkode-linux-amd64.deb",
+    "simplkode-linux-arm64.deb": "https://github.com/mp-lb/releases/releases/download/simplkode-desktop-v0.1.384/simplkode-linux-arm64.deb",
+    "simplkode-linux-x86_64.AppImage": "https://github.com/mp-lb/releases/releases/download/simplkode-desktop-v0.1.384/simplkode-linux-x86_64.AppImage",
+    "simplkode-linux-x86_64.rpm": "https://github.com/mp-lb/releases/releases/download/simplkode-desktop-v0.1.384/simplkode-linux-x86_64.rpm",
+    "simplkode-windows-x64.exe": "https://github.com/mp-lb/releases/releases/download/simplkode-desktop-v0.1.384/simplkode-windows-x64.exe",
+    "simplkode-x64.dmg": "https://github.com/mp-lb/releases/releases/download/simplkode-desktop-v0.1.384/simplkode-x64.dmg",
+    "simplkode-x64.zip": "https://github.com/mp-lb/releases/releases/download/simplkode-desktop-v0.1.384/simplkode-x64.zip"
   },
-  "tag": "simplkode-desktop-v0.1.383",
-  "url": "https://github.com/mp-lb/releases/releases/tag/simplkode-desktop-v0.1.383",
-  "version": "0.1.383"
+  "tag": "simplkode-desktop-v0.1.384",
+  "url": "https://github.com/mp-lb/releases/releases/tag/simplkode-desktop-v0.1.384",
+  "version": "0.1.384"
 }
