@@ -1,0 +1,15 @@
+version: 0.1.1
+files:
+- url: https://github.com/mp-lb/releases/releases/download/simplweb-desktop-v0.1.1/simplweb-linux-amd64.deb
+  size: 100849084
+  sha512: CM+YSSxgQ2eeXuXqICEvPlWX8VHId2d/ktlan1Pv+xr6XfzLhQyY662ZCVvXUuux3ewDs6BnIohU4RGoQerPGQ==
+- url: https://github.com/mp-lb/releases/releases/download/simplweb-desktop-v0.1.1/simplweb-linux-x86_64.rpm
+  size: 90407189
+  sha512: QtVLvkTGVmU1Y0OWA2RzX/zFl/gMko4X9YfgEd3Rhs6Y9YeGZSD/Ewk0phPBgfMVz5SAtcl7LxI+BBTuLdxxCA==
+- url: https://github.com/mp-lb/releases/releases/download/simplweb-desktop-v0.1.1/simplweb-linux-x86_64.AppImage
+  size: 125772952
+  sha512: NsKa5LC0cKbElMowxFfwfBnwM+UmwwgXxZP3HMyvAlHuvzc4F5Fe6Nd+aeIMLMQGT7YbeOSVhScbSJYjkE6vew==
+  blockMapSize: 132268
+path: https://github.com/mp-lb/releases/releases/download/simplweb-desktop-v0.1.1/simplweb-linux-amd64.deb
+sha512: CM+YSSxgQ2eeXuXqICEvPlWX8VHId2d/ktlan1Pv+xr6XfzLhQyY662ZCVvXUuux3ewDs6BnIohU4RGoQerPGQ==
+releaseDate: 2026-12-17 03:14:04.206000+00:00
