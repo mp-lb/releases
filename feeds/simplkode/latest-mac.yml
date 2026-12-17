@@ -1,17 +1,17 @@
-version: 0.1.365
+version: 0.1.366
 files:
-- url: https://github.com/mp-lb/releases/releases/download/simplkode-desktop-v0.1.365/simplkode-x64.zip
-  sha512: GGiFtxNagFPWwYoTtGp+dXMD8qPu1K7g5KE9vCdQIIh4+huS/4gfFlYl9ooe8ZFJfLU6HgZLpCfJVBpUSueBwg==
-  size: 148136634
-- url: https://github.com/mp-lb/releases/releases/download/simplkode-desktop-v0.1.365/simplkode-arm64.zip
-  sha512: 70wmvKglP2gVQDes8MTGaI2vljthxL/0LYyk+QET5FnFSPO0dO6l4SlMeP/gAQZihpmM/YxABCrQRN1D2SEy6A==
-  size: 141541923
-- url: https://github.com/mp-lb/releases/releases/download/simplkode-desktop-v0.1.365/simplkode-x64.dmg
-  sha512: +johdaeCqgEKFIYFTcv0Qyoxl0CGQNEdfJOKqZ608aYWvFnCMSesDVgaF14//Fvb8glfYkYcL3VTwiPuCmwMrw==
-  size: 153324730
-- url: https://github.com/mp-lb/releases/releases/download/simplkode-desktop-v0.1.365/simplkode-arm64.dmg
-  sha512: hqb/3SyZWHfZAtry6w07UXlFdT/1mi7zaYOco2vn52WQkOyrCm3ZmiTYRRIp6rJwBorurrRqZmzH5Kz8onUONg==
-  size: 146764979
-path: https://github.com/mp-lb/releases/releases/download/simplkode-desktop-v0.1.365/simplkode-x64.zip
-sha512: GGiFtxNagFPWwYoTtGp+dXMD8qPu1K7g5KE9vCdQIIh4+huS/4gfFlYl9ooe8ZFJfLU6HgZLpCfJVBpUSueBwg==
-releaseDate: '2026-12-17T00:43:55.435Z'
+- url: https://github.com/mp-lb/releases/releases/download/simplkode-desktop-v0.1.366/simplkode-x64.zip
+  sha512: auqwWmEOBspymfKdXWjR8/nbkYv6i9mzwDsCN/MVrKhjabW1yydf7M1Wis/jWQUrMPglmGX9igt06f7Aj6uanw==
+  size: 148138191
+- url: https://github.com/mp-lb/releases/releases/download/simplkode-desktop-v0.1.366/simplkode-arm64.zip
+  sha512: x1fNIL8NcQnC3sk3YPHmEoqcCYWVA2dHHsVLz9yZl7H3/Ma472qbjGxr3TDxOV8nfiati+AqnbEluJJnh6lVVw==
+  size: 141543487
+- url: https://github.com/mp-lb/releases/releases/download/simplkode-desktop-v0.1.366/simplkode-x64.dmg
+  sha512: soAahDmvAvP4ixUZvTxnyC7SK6Wlfkc9Y0Gk5fNYiO/wb7HlKDMbRcjeqN1FrTrSmUGJS9pOajKAgr3wcTuFVw==
+  size: 153331578
+- url: https://github.com/mp-lb/releases/releases/download/simplkode-desktop-v0.1.366/simplkode-arm64.dmg
+  sha512: j7SMugHdQDEDEVfIMUISH9jU6uKMTs8eMUtCIZtIe5gplmAJRH1NjprIQoikKIHOdoragFuN3NnL97LW7FGuow==
+  size: 146762819
+path: https://github.com/mp-lb/releases/releases/download/simplkode-desktop-v0.1.366/simplkode-x64.zip
+sha512: auqwWmEOBspymfKdXWjR8/nbkYv6i9mzwDsCN/MVrKhjabW1yydf7M1Wis/jWQUrMPglmGX9igt06f7Aj6uanw==
+releaseDate: '2026-12-17T00:57:06.877Z'
