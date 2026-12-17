@@ -1,17 +1,17 @@
-version: 0.1.5
+version: 0.1.7
 files:
-- url: https://github.com/mp-lb/releases/releases/download/simplweb-desktop-v0.1.5/simplweb-x64.zip
-  sha512: D6mHD2fQyn8KkpOCxR/7zHlesRr7wi0JcvEZ+0SwViXHVVfHbM/7NbBRXtVlunlFy+pt7gtWV7dyXkVkDlXNLA==
-  size: 122716602
-- url: https://github.com/mp-lb/releases/releases/download/simplweb-desktop-v0.1.5/simplweb-arm64.zip
-  sha512: jWhPRQViI8tIfGBigWeotOd4UzJw1/NV0hYCTKorSKV/P4V3/lBCNrmWFQBR9cHZ1m9Si3pFWALqDCjGon8rAg==
-  size: 115433724
-- url: https://github.com/mp-lb/releases/releases/download/simplweb-desktop-v0.1.5/simplweb-x64.dmg
-  sha512: m61s9/Qfalhg06VwegAG1mZu1PaJ2KhI2QO8FyDLSscEmMMeyAn5ifnEvcxxw3F8HO2IEPlMEjlABey6kVJ4VQ==
-  size: 126693727
-- url: https://github.com/mp-lb/releases/releases/download/simplweb-desktop-v0.1.5/simplweb-arm64.dmg
-  sha512: V5pHHnSedBUn4dQBlsMH+h+Hl049Z6pMDzvAF8gT9VK8DzWr5RbzEFqzR0vEPZV+Xmsm6n5Rrds7wT1OZF2ixg==
-  size: 119403721
-path: https://github.com/mp-lb/releases/releases/download/simplweb-desktop-v0.1.5/simplweb-x64.zip
-sha512: D6mHD2fQyn8KkpOCxR/7zHlesRr7wi0JcvEZ+0SwViXHVVfHbM/7NbBRXtVlunlFy+pt7gtWV7dyXkVkDlXNLA==
-releaseDate: '2026-12-17T07:13:32.501Z'
+- url: https://github.com/mp-lb/releases/releases/download/simplweb-desktop-v0.1.7/simplweb-x64.zip
+  sha512: MFns8t6tZQU/tRJZ5SjTecw8au49daEYNz1+xnoKK5KxkBMGQptgJbbEhVbU/d9nqkHDsmqBQdsIpo4YkW676g==
+  size: 122720803
+- url: https://github.com/mp-lb/releases/releases/download/simplweb-desktop-v0.1.7/simplweb-arm64.zip
+  sha512: MT+5hE4Wiso+DsI0GNq146TDlYaIDDUDznNk4hyBQbtmWfZtM60Xtiab7vLnM63iEs/YQ0tUCINGwIRyS0Jr9Q==
+  size: 115437940
+- url: https://github.com/mp-lb/releases/releases/download/simplweb-desktop-v0.1.7/simplweb-x64.dmg
+  sha512: 56XerQC8F2tjCmHrAi+7aftUUTIuKQ6+U3glJDdzHDKzd4monCCKk7Rz6OaUBxavGFfBdip9xl/9QuA/Cs6+wA==
+  size: 126672808
+- url: https://github.com/mp-lb/releases/releases/download/simplweb-desktop-v0.1.7/simplweb-arm64.dmg
+  sha512: sBcPyvAniNVnGGB9NNrli8eUcKSd485WzB8jjAQataL3QAXLnzFZVM40zPRElaW/QKvYJEXwHGBP8JTBvAi3YQ==
+  size: 119401269
+path: https://github.com/mp-lb/releases/releases/download/simplweb-desktop-v0.1.7/simplweb-x64.zip
+sha512: MFns8t6tZQU/tRJZ5SjTecw8au49daEYNz1+xnoKK5KxkBMGQptgJbbEhVbU/d9nqkHDsmqBQdsIpo4YkW676g==
+releaseDate: '2026-12-17T08:18:42.752Z'
