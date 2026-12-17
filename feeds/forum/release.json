@@ -1,23 +1,23 @@
 {
   "assets": {
-    "forum-arm64.dmg": "https://github.com/mp-lb/releases/releases/download/forum-desktop-v1.1.190/forum-arm64.dmg",
-    "forum-arm64.zip": "https://github.com/mp-lb/releases/releases/download/forum-desktop-v1.1.190/forum-arm64.zip",
-    "forum-linux-aarch64.AppImage": "https://github.com/mp-lb/releases/releases/download/forum-desktop-v1.1.190/forum-linux-aarch64.AppImage",
-    "forum-linux-aarch64.flatpak": "https://github.com/mp-lb/releases/releases/download/forum-desktop-v1.1.190/forum-linux-aarch64.flatpak",
-    "forum-linux-aarch64.rpm": "https://github.com/mp-lb/releases/releases/download/forum-desktop-v1.1.190/forum-linux-aarch64.rpm",
-    "forum-linux-amd64.deb": "https://github.com/mp-lb/releases/releases/download/forum-desktop-v1.1.190/forum-linux-amd64.deb",
-    "forum-linux-arm64.deb": "https://github.com/mp-lb/releases/releases/download/forum-desktop-v1.1.190/forum-linux-arm64.deb",
-    "forum-linux-x86_64.AppImage": "https://github.com/mp-lb/releases/releases/download/forum-desktop-v1.1.190/forum-linux-x86_64.AppImage",
-    "forum-linux-x86_64.flatpak": "https://github.com/mp-lb/releases/releases/download/forum-desktop-v1.1.190/forum-linux-x86_64.flatpak",
-    "forum-linux-x86_64.rpm": "https://github.com/mp-lb/releases/releases/download/forum-desktop-v1.1.190/forum-linux-x86_64.rpm",
-    "forum-windows-x64.exe": "https://github.com/mp-lb/releases/releases/download/forum-desktop-v1.1.190/forum-windows-x64.exe",
-    "forum-x64.dmg": "https://github.com/mp-lb/releases/releases/download/forum-desktop-v1.1.190/forum-x64.dmg",
-    "forum-x64.zip": "https://github.com/mp-lb/releases/releases/download/forum-desktop-v1.1.190/forum-x64.zip",
-    "latest-linux-arm64.yml": "https://github.com/mp-lb/releases/releases/download/forum-desktop-v1.1.190/latest-linux-arm64.yml",
-    "latest-linux.yml": "https://github.com/mp-lb/releases/releases/download/forum-desktop-v1.1.190/latest-linux.yml",
-    "latest-mac.yml": "https://github.com/mp-lb/releases/releases/download/forum-desktop-v1.1.190/latest-mac.yml"
+    "forum-arm64.dmg": "https://github.com/mp-lb/releases/releases/download/forum-desktop-v1.1.193/forum-arm64.dmg",
+    "forum-arm64.zip": "https://github.com/mp-lb/releases/releases/download/forum-desktop-v1.1.193/forum-arm64.zip",
+    "forum-linux-aarch64.AppImage": "https://github.com/mp-lb/releases/releases/download/forum-desktop-v1.1.193/forum-linux-aarch64.AppImage",
+    "forum-linux-aarch64.flatpak": "https://github.com/mp-lb/releases/releases/download/forum-desktop-v1.1.193/forum-linux-aarch64.flatpak",
+    "forum-linux-aarch64.rpm": "https://github.com/mp-lb/releases/releases/download/forum-desktop-v1.1.193/forum-linux-aarch64.rpm",
+    "forum-linux-amd64.deb": "https://github.com/mp-lb/releases/releases/download/forum-desktop-v1.1.193/forum-linux-amd64.deb",
+    "forum-linux-arm64.deb": "https://github.com/mp-lb/releases/releases/download/forum-desktop-v1.1.193/forum-linux-arm64.deb",
+    "forum-linux-x86_64.AppImage": "https://github.com/mp-lb/releases/releases/download/forum-desktop-v1.1.193/forum-linux-x86_64.AppImage",
+    "forum-linux-x86_64.flatpak": "https://github.com/mp-lb/releases/releases/download/forum-desktop-v1.1.193/forum-linux-x86_64.flatpak",
+    "forum-linux-x86_64.rpm": "https://github.com/mp-lb/releases/releases/download/forum-desktop-v1.1.193/forum-linux-x86_64.rpm",
+    "forum-windows-x64.exe": "https://github.com/mp-lb/releases/releases/download/forum-desktop-v1.1.193/forum-windows-x64.exe",
+    "forum-x64.dmg": "https://github.com/mp-lb/releases/releases/download/forum-desktop-v1.1.193/forum-x64.dmg",
+    "forum-x64.zip": "https://github.com/mp-lb/releases/releases/download/forum-desktop-v1.1.193/forum-x64.zip",
+    "latest-linux-arm64.yml": "https://github.com/mp-lb/releases/releases/download/forum-desktop-v1.1.193/latest-linux-arm64.yml",
+    "latest-linux.yml": "https://github.com/mp-lb/releases/releases/download/forum-desktop-v1.1.193/latest-linux.yml",
+    "latest-mac.yml": "https://github.com/mp-lb/releases/releases/download/forum-desktop-v1.1.193/latest-mac.yml"
   },
-  "tag": "forum-desktop-v1.1.190",
-  "url": "https://github.com/mp-lb/releases/releases/tag/forum-desktop-v1.1.190",
-  "version": "1.1.190"
+  "tag": "forum-desktop-v1.1.193",
+  "url": "https://github.com/mp-lb/releases/releases/tag/forum-desktop-v1.1.193",
+  "version": "1.1.193"
 }
