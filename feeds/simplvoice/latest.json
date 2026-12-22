@@ -1,62 +1,62 @@
 {
-  "version": "0.1.18",
-  "pub_date": "2026-12-17T22:59:41.989Z",
+  "version": "0.1.19",
+  "pub_date": "2026-12-22T01:53:32.083Z",
   "platforms": {
     "darwin-aarch64": {
-      "url": "https://github.com/mp-lb/releases/releases/download/simplvoice-desktop-v0.1.18/simplvoice-arm64.app.tar.gz",
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVUSThtbWYwalpwZU5hUXFmOTBWTEJ0RUVlK050N2N4d1hkWjhLZzA4ckYvRGc2L3J2eERYM0E5WWVMY2NGR2ZFNmhya2NBclVMaXZzVCs5U3ZzNERZanlPbVFUZmliRFE4PQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk3NTQ4MjMyCWZpbGU6c2ltcGx2b2ljZS5hcHAudGFyLmd6CXZlcnNpb246MC4xLjE4CmhoSGYyTEFYekt2OUl1bWMvWHF3YWIvekt1eDUrb3h3MHFuQXEzUk96cDgxU0ZnVDB4N2lHRS9WRE9zaHhNSnhhbWVDVm1ldHZRWmhRbnZoU1R6N0FBPT0K"
+      "url": "https://github.com/mp-lb/releases/releases/download/simplvoice-desktop-v0.1.19/simplvoice-arm64.app.tar.gz",
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVUSThtbWYwalpwZUJkOEJxU0NUQ0J0clNNYWJZaENXdUVxWlcwQmM3cXNLaS9EelFqTm4zbjU1N21YQjFHRFVkNkpEVWlDNGhhL3k5dStseG1RVFNCZ21FUnR0SHBiVUFFPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk3OTA0MzQwCWZpbGU6c2ltcGx2b2ljZS5hcHAudGFyLmd6CXZlcnNpb246MC4xLjE5Ckw2QWlPS3ZDNzNOaS9UNlJJN3d2SUpqN0JJWWNVSk5NZGMvamo2SkxvWVRmdzZOZWpyVEFicU1rdUZUVmVSaFdIdzNMUGNnaG42d0tscVpxbGVYcEJRPT0K"
     },
     "darwin-aarch64-app": {
-      "url": "https://github.com/mp-lb/releases/releases/download/simplvoice-desktop-v0.1.18/simplvoice-arm64.app.tar.gz",
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVUSThtbWYwalpwZU5hUXFmOTBWTEJ0RUVlK050N2N4d1hkWjhLZzA4ckYvRGc2L3J2eERYM0E5WWVMY2NGR2ZFNmhya2NBclVMaXZzVCs5U3ZzNERZanlPbVFUZmliRFE4PQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk3NTQ4MjMyCWZpbGU6c2ltcGx2b2ljZS5hcHAudGFyLmd6CXZlcnNpb246MC4xLjE4CmhoSGYyTEFYekt2OUl1bWMvWHF3YWIvekt1eDUrb3h3MHFuQXEzUk96cDgxU0ZnVDB4N2lHRS9WRE9zaHhNSnhhbWVDVm1ldHZRWmhRbnZoU1R6N0FBPT0K"
+      "url": "https://github.com/mp-lb/releases/releases/download/simplvoice-desktop-v0.1.19/simplvoice-arm64.app.tar.gz",
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVUSThtbWYwalpwZUJkOEJxU0NUQ0J0clNNYWJZaENXdUVxWlcwQmM3cXNLaS9EelFqTm4zbjU1N21YQjFHRFVkNkpEVWlDNGhhL3k5dStseG1RVFNCZ21FUnR0SHBiVUFFPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk3OTA0MzQwCWZpbGU6c2ltcGx2b2ljZS5hcHAudGFyLmd6CXZlcnNpb246MC4xLjE5Ckw2QWlPS3ZDNzNOaS9UNlJJN3d2SUpqN0JJWWNVSk5NZGMvamo2SkxvWVRmdzZOZWpyVEFicU1rdUZUVmVSaFdIdzNMUGNnaG42d0tscVpxbGVYcEJRPT0K"
     },
     "darwin-x86_64": {
-      "url": "https://github.com/mp-lb/releases/releases/download/simplvoice-desktop-v0.1.18/simplvoice-x64.app.tar.gz",
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVUSThtbWYwalpwZUVYK0tCRXZmeldKUUs2VXUxdjBnd0NsSUt6OHRDOWxIcTRyWjZOZmpJeDdJZVgzeFNxekJYdzQ5ZGcyQ1NVblZOSlF0Y0ZuQk03UHZFQXFXTWVvZ1F3PQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk3NTQ4MjczCWZpbGU6c2ltcGx2b2ljZS5hcHAudGFyLmd6CXZlcnNpb246MC4xLjE4CjAyVTJUTnFDUEk1U1RqelB1bG5iS1hkMis0N0VMbkZMV3JzdEhWODFLREpic1UzcElBbSthTVgxeXl2bmdsR294RFR6QVFJY1c2akU2MFU4YmdDWEJRPT0K"
+      "url": "https://github.com/mp-lb/releases/releases/download/simplvoice-desktop-v0.1.19/simplvoice-x64.app.tar.gz",
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVUSThtbWYwalpwZUR3ZU9EaEwxanM5Nm4razZkNkZOVXk0dUt1dmRtY0R2T1dkTzYvR25tVk11NVZJZDh5STVmNGlsRGQ1R3k4SWxCcnM5Wnpiei9Qdms4NUhHd0dZdWdvPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk3OTA0MzgxCWZpbGU6c2ltcGx2b2ljZS5hcHAudGFyLmd6CXZlcnNpb246MC4xLjE5CnFiZ0RrSXVZQnNRdWYvcERsV21KbjFOWkxJa3g3RlR0blFvK2JzUjBJakhUY1pmenhIbVQ1WTNac3paTS9CSEJPY2kwMzR6bUpvSnZhdVRqTUF0QkRRPT0K"
     },
     "darwin-x86_64-app": {
-      "url": "https://github.com/mp-lb/releases/releases/download/simplvoice-desktop-v0.1.18/simplvoice-x64.app.tar.gz",
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVUSThtbWYwalpwZUVYK0tCRXZmeldKUUs2VXUxdjBnd0NsSUt6OHRDOWxIcTRyWjZOZmpJeDdJZVgzeFNxekJYdzQ5ZGcyQ1NVblZOSlF0Y0ZuQk03UHZFQXFXTWVvZ1F3PQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk3NTQ4MjczCWZpbGU6c2ltcGx2b2ljZS5hcHAudGFyLmd6CXZlcnNpb246MC4xLjE4CjAyVTJUTnFDUEk1U1RqelB1bG5iS1hkMis0N0VMbkZMV3JzdEhWODFLREpic1UzcElBbSthTVgxeXl2bmdsR294RFR6QVFJY1c2akU2MFU4YmdDWEJRPT0K"
+      "url": "https://github.com/mp-lb/releases/releases/download/simplvoice-desktop-v0.1.19/simplvoice-x64.app.tar.gz",
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVUSThtbWYwalpwZUR3ZU9EaEwxanM5Nm4razZkNkZOVXk0dUt1dmRtY0R2T1dkTzYvR25tVk11NVZJZDh5STVmNGlsRGQ1R3k4SWxCcnM5Wnpiei9Qdms4NUhHd0dZdWdvPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk3OTA0MzgxCWZpbGU6c2ltcGx2b2ljZS5hcHAudGFyLmd6CXZlcnNpb246MC4xLjE5CnFiZ0RrSXVZQnNRdWYvcERsV21KbjFOWkxJa3g3RlR0blFvK2JzUjBJakhUY1pmenhIbVQ1WTNac3paTS9CSEJPY2kwMzR6bUpvSnZhdVRqTUF0QkRRPT0K"
     },
     "linux-x86_64": {
-      "url": "https://github.com/mp-lb/releases/releases/download/simplvoice-desktop-v0.1.18/simplvoice-linux-x86_64.AppImage",
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVUSThtbWYwalpwZUI4dWlSQW5ycFNGYzNtbEVoczBrSlRhdkVpd0hvOHE3MjBPMTdwQWphTkwza09DdjFHNFNhMXVKckhLNGFrUnY0d2VUa3Q4c1VoYkJaQjhrSWFMR3d3PQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk3NTQ4MzE1CWZpbGU6c2ltcGx2b2ljZV8wLjEuMThfYW1kNjQuQXBwSW1hZ2UJdmVyc2lvbjowLjEuMTgKZm0yYWRiUkM5S2duWVJGZkIwM0grejBDMDdlMlR1YTdvVkNOemVOR240L3lVc0FydVFQU3oxTVVaTHdEZjgwV1dCZFR4c05ldzE3cldNNmRraFpJQ0E9PQo="
+      "url": "https://github.com/mp-lb/releases/releases/download/simplvoice-desktop-v0.1.19/simplvoice-linux-x86_64.AppImage",
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVUSThtbWYwalpwZUpURGdvV2gxeTdLVERoYXlhQW5nYzNLc29HTloyaWFzdmJKa2ZYRVY2UE12STBhZzJVbkc4d3JSWjVQLzBIYTdOQlFvM1prU0ljN0loUS9WbDEyNXdjPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk3OTA0Mzc2CWZpbGU6c2ltcGx2b2ljZV8wLjEuMTlfYW1kNjQuQXBwSW1hZ2UJdmVyc2lvbjowLjEuMTkKNVZOdk92NWFFTVZzL2ZNK1hzWGJQNDhFdDVnVVZDenlZdHJtWS9ocGxrVFJHMGpoUzJ3aHZLa3dCclA4eFpmVnRVdjlDbUVqUUdma09wWWRLTXFyRFE9PQo="
     },
     "linux-x86_64-appimage": {
-      "url": "https://github.com/mp-lb/releases/releases/download/simplvoice-desktop-v0.1.18/simplvoice-linux-x86_64.AppImage",
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVUSThtbWYwalpwZUI4dWlSQW5ycFNGYzNtbEVoczBrSlRhdkVpd0hvOHE3MjBPMTdwQWphTkwza09DdjFHNFNhMXVKckhLNGFrUnY0d2VUa3Q4c1VoYkJaQjhrSWFMR3d3PQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk3NTQ4MzE1CWZpbGU6c2ltcGx2b2ljZV8wLjEuMThfYW1kNjQuQXBwSW1hZ2UJdmVyc2lvbjowLjEuMTgKZm0yYWRiUkM5S2duWVJGZkIwM0grejBDMDdlMlR1YTdvVkNOemVOR240L3lVc0FydVFQU3oxTVVaTHdEZjgwV1dCZFR4c05ldzE3cldNNmRraFpJQ0E9PQo="
+      "url": "https://github.com/mp-lb/releases/releases/download/simplvoice-desktop-v0.1.19/simplvoice-linux-x86_64.AppImage",
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVUSThtbWYwalpwZUpURGdvV2gxeTdLVERoYXlhQW5nYzNLc29HTloyaWFzdmJKa2ZYRVY2UE12STBhZzJVbkc4d3JSWjVQLzBIYTdOQlFvM1prU0ljN0loUS9WbDEyNXdjPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk3OTA0Mzc2CWZpbGU6c2ltcGx2b2ljZV8wLjEuMTlfYW1kNjQuQXBwSW1hZ2UJdmVyc2lvbjowLjEuMTkKNVZOdk92NWFFTVZzL2ZNK1hzWGJQNDhFdDVnVVZDenlZdHJtWS9ocGxrVFJHMGpoUzJ3aHZLa3dCclA4eFpmVnRVdjlDbUVqUUdma09wWWRLTXFyRFE9PQo="
     },
     "linux-x86_64-deb": {
-      "url": "https://github.com/mp-lb/releases/releases/download/simplvoice-desktop-v0.1.18/simplvoice-linux-amd64.deb",
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVUSThtbWYwalpwZURxVW9VaTBienBGYUxoV3Nwemx5ZEpGdm9QK25BZ2ZHbHB1L2YzMTZ4RDJGNys1Z3FuZlI1Wk42dzR2RVVsWk1JS21ENHJHbG0wdlZSRTFNUFNQS1E0PQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk3NTQ4MzE1CWZpbGU6c2ltcGx2b2ljZV8wLjEuMThfYW1kNjQuZGViCXZlcnNpb246MC4xLjE4CllSVVpvcC9BelpDbWxzbnJKZUxRTVlzOG9rdE9BdjhJTk8yNlJsd2p0VXM2Zi9jQ2NveFlpOC9ZcVhvbSswU3JwWkF5aWZuSzNMWkF1cEEvYlE2a0N3PT0K"
+      "url": "https://github.com/mp-lb/releases/releases/download/simplvoice-desktop-v0.1.19/simplvoice-linux-amd64.deb",
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVUSThtbWYwalpwZUxXdkZkaUlFSy8yWDlEbmh0Nk96WWdyWHA3ZEt3b0VzVGU0eVkzL3NBY2JKUzBlcmkvamd6blVKUmdFdUlFOEErcXpVeWg2Zkl4MWNPSzdCYU9Ed2dvPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk3OTA0Mzc2CWZpbGU6c2ltcGx2b2ljZV8wLjEuMTlfYW1kNjQuZGViCXZlcnNpb246MC4xLjE5CmNZK0hFeTUvNUF2eDRtaDVzRVhWY3BiREc3Yk5HVkw4Z0tOTDFHNGdvRjRFQldBcTNGeE4rNys2MExrK2xRTVlTb2ljZC8vc1hLVnZ3RmRLVGhtZENBPT0K"
     },
     "linux-x86_64-rpm": {
-      "url": "https://github.com/mp-lb/releases/releases/download/simplvoice-desktop-v0.1.18/simplvoice-linux-x86_64.rpm",
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVUSThtbWYwalpwZU96ZHlsNUNaVmUrVkw5WDdTL0Jyb2FGZzZGRVBRRm92Zk9zc051bE9IOExKd3liWG9KUmFrZ3UvZTRPUlZZTy9EN1hQN055VjUzS3U2c1Rld3BvTHc4PQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk3NTQ4MzE1CWZpbGU6c2ltcGx2b2ljZS1saW51eC14ODZfNjQucnBtClJMYnJYa2dtS0dFMXgvQzB3M2Y3bCs3Y0pzd2xITjB0U3lQZmxKNG4ySWhaTk1iMlRZWWZHcHVFam9JeUNveW1DbUFzS1lZNGFTWHlrdUJyTHFYekJRPT0K"
+      "url": "https://github.com/mp-lb/releases/releases/download/simplvoice-desktop-v0.1.19/simplvoice-linux-x86_64.rpm",
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVUSThtbWYwalpwZUdvckgxS01oNXF0VzN2QnJNazBwVVpteWx6cWtKM3lFbWtVbVhkRDNtLzViSjZ5b05pKzBzbWhVQ0ZVQzJuK096STVmTm5TRzNnQ241YVpPQTFIa2cwPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk3OTA0Mzc3CWZpbGU6c2ltcGx2b2ljZS1saW51eC14ODZfNjQucnBtCm1IcThxZ1Y2N3RHbnhUclo1aTlGazJYQXhra2xuVmNBa3hnR00vb0lPdGZ3cW9NVjhhdzlXNXZyUWJqSi8wRG9oZC84bzZrRzZjN3NKR2p5YWZtSUFBPT0K"
     },
     "linux-aarch64": {
-      "url": "https://github.com/mp-lb/releases/releases/download/simplvoice-desktop-v0.1.18/simplvoice-linux-aarch64.AppImage",
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVUSThtbWYwalpwZUFzT2dZZUdzdDZ3MlVBQnZQRVlTWUhqcnA3TXNtaHdLQzRsT2I2bnRycWJmaU5lQTBjS0MzdXg4ZVZxTUxMV056SDlpM2lxbWdHQ0tCZzVPUVJFN0FzPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk3NTQ4MzM5CWZpbGU6c2ltcGx2b2ljZV8wLjEuMThfYWFyY2g2NC5BcHBJbWFnZQl2ZXJzaW9uOjAuMS4xOApGaUpza3ZqMFFHQlB3bEp0blp4R3NxMXE5VkJNUHNDdWNQdFpTK25IaVJmeDVWaVhxT1FyRkVCT2xiV2JQcHREb1F5QjU4bE9sTmtkSE5LOGk2NGhEQT09Cg=="
+      "url": "https://github.com/mp-lb/releases/releases/download/simplvoice-desktop-v0.1.19/simplvoice-linux-aarch64.AppImage",
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVUSThtbWYwalpwZUFzUFBXN1VhcXFnS1pLWDEvcnFxRzhGU3JuSFFDMjJtbWlDQkdDRCtYT3k4YWxWSk03RnBQK2VwMjVGQnBXaElEQngzQVZGazE5RVA5VzNrTkVvYUEwPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk3OTA0MzY1CWZpbGU6c2ltcGx2b2ljZV8wLjEuMTlfYWFyY2g2NC5BcHBJbWFnZQl2ZXJzaW9uOjAuMS4xOQpHOVJXNXZtZGZYcUY2cWVzVUdUcDVoaGJMeW5kTkNieElqU2xHU2Q5M05UN24zeEZsbThQNWR6bnFuZG9CUXBVTUlmZWtaWThaeklRN2xhUDV0SW5CZz09Cg=="
     },
     "linux-aarch64-appimage": {
-      "url": "https://github.com/mp-lb/releases/releases/download/simplvoice-desktop-v0.1.18/simplvoice-linux-aarch64.AppImage",
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVUSThtbWYwalpwZUFzT2dZZUdzdDZ3MlVBQnZQRVlTWUhqcnA3TXNtaHdLQzRsT2I2bnRycWJmaU5lQTBjS0MzdXg4ZVZxTUxMV056SDlpM2lxbWdHQ0tCZzVPUVJFN0FzPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk3NTQ4MzM5CWZpbGU6c2ltcGx2b2ljZV8wLjEuMThfYWFyY2g2NC5BcHBJbWFnZQl2ZXJzaW9uOjAuMS4xOApGaUpza3ZqMFFHQlB3bEp0blp4R3NxMXE5VkJNUHNDdWNQdFpTK25IaVJmeDVWaVhxT1FyRkVCT2xiV2JQcHREb1F5QjU4bE9sTmtkSE5LOGk2NGhEQT09Cg=="
+      "url": "https://github.com/mp-lb/releases/releases/download/simplvoice-desktop-v0.1.19/simplvoice-linux-aarch64.AppImage",
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVUSThtbWYwalpwZUFzUFBXN1VhcXFnS1pLWDEvcnFxRzhGU3JuSFFDMjJtbWlDQkdDRCtYT3k4YWxWSk03RnBQK2VwMjVGQnBXaElEQngzQVZGazE5RVA5VzNrTkVvYUEwPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk3OTA0MzY1CWZpbGU6c2ltcGx2b2ljZV8wLjEuMTlfYWFyY2g2NC5BcHBJbWFnZQl2ZXJzaW9uOjAuMS4xOQpHOVJXNXZtZGZYcUY2cWVzVUdUcDVoaGJMeW5kTkNieElqU2xHU2Q5M05UN24zeEZsbThQNWR6bnFuZG9CUXBVTUlmZWtaWThaeklRN2xhUDV0SW5CZz09Cg=="
     },
     "linux-aarch64-deb": {
-      "url": "https://github.com/mp-lb/releases/releases/download/simplvoice-desktop-v0.1.18/simplvoice-linux-arm64.deb",
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVUSThtbWYwalpwZU50cTY4bTV2Zk5yWVp2enR4VVNqZWpqK3NxTEdQbHVvTWlDLzdZTVdGRmRVVVpmYzZoZ1RRODNrOHpEWHk2ZTFaYXI4anhheTZDcnlWMFJPbjRvNVE4PQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk3NTQ4MzM5CWZpbGU6c2ltcGx2b2ljZV8wLjEuMThfYXJtNjQuZGViCXZlcnNpb246MC4xLjE4CnJ0QXBzaW9aMXMrWTJMSU9qMEdpU1hZQWJEZnF3VTFwaVp0L0h4T2dxWXVScklsVG9lVmtWY0RoVXhxekxub3J4ZDZ6WmxrUjZlNjBRbm4zcE1SOUFRPT0K"
+      "url": "https://github.com/mp-lb/releases/releases/download/simplvoice-desktop-v0.1.19/simplvoice-linux-arm64.deb",
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVUSThtbWYwalpwZUxla01PaEpqR1RWSmZCeXJVTXVQbU90Y01xVmRRa2ZjQ3BVUzFlYjVFaE4wT1ZaVEtYMnJEMnhIUWVRckdsTU1Xdk5FTy85bEFkb0tLNlRZTzU2RVFnPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk3OTA0MzY1CWZpbGU6c2ltcGx2b2ljZV8wLjEuMTlfYXJtNjQuZGViCXZlcnNpb246MC4xLjE5CkFMOTMzeGVSdzBHaEdOc1Uwc3V2d3kxL3VBLzVwcVJkeW51MTZsd3J1QnhKRlFZcTNyNE55U2xhdkFGY0JWNUd6NXdiU09PS2R5OW1sOGc4NzhuN0NRPT0K"
     },
     "linux-aarch64-rpm": {
-      "url": "https://github.com/mp-lb/releases/releases/download/simplvoice-desktop-v0.1.18/simplvoice-linux-aarch64.rpm",
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVUSThtbWYwalpwZU9KN1h5RkFwZEZSUXgwdnp5RmFjSUtvNTg5djZvcFgxQUszRHFmWHVkcE03MDU5SzF1U3pXMFlmYjFFbEorWXkxbHJ5ZzdkYStkQzBRUkprdHJ3cVE4PQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk3NTQ4MzQwCWZpbGU6c2ltcGx2b2ljZS1saW51eC1hYXJjaDY0LnJwbQpRWVRTVlpBWmFoSEdQKytyVU9vb01UVWxDM2cvcFFmdGlWZUlCQ1dXcE0wUGE5U242QXRnRTdneDBZVVRmNytrT2tJRyt5MklHek83enBIMjNLNXNDdz09Cg=="
+      "url": "https://github.com/mp-lb/releases/releases/download/simplvoice-desktop-v0.1.19/simplvoice-linux-aarch64.rpm",
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVUSThtbWYwalpwZUQrcWJBS1pnVkZFbDVTcDJvTzREQ0RxRXlJWHdVenFFRmdabitwcUF5dWFMb3phTnNTUmIzZGlDdlcxamdhVm0xdkE3eUxKNnR0ZGo5cmlUdDZTaHdVPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk3OTA0MzY3CWZpbGU6c2ltcGx2b2ljZS1saW51eC1hYXJjaDY0LnJwbQp4QnhDV1djZHlmaWlXV0hIdkVpbkxaK3RSTFAzN1F2cjVWRnMzbDYvQmRIOWJqTWhBTThQRmtoQXc1bUNtUGNhTkZzRkZqbmdZajE4TCtXNlJRcTJBUT09Cg=="
     },
     "windows-x86_64": {
-      "url": "https://github.com/mp-lb/releases/releases/download/simplvoice-desktop-v0.1.18/simplvoice-windows-x64.exe",
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVUSThtbWYwalpwZUpJTjB6NFg0SnBZVUtuMlhhWTJtczlQOU1PN2ExMVB0bXlUcFhVaStiRlA1MnJoU1lEU3lMUkR5NzR6eUVxUHJTUUNHTHhxZzlna0RUQm0waWh2REFJPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk3NTQ4MjM5CWZpbGU6c2ltcGx2b2ljZV8wLjEuMThfeDY0LXNldHVwLmV4ZQl2ZXJzaW9uOjAuMS4xOApDeEQ0WmNoOE53Q1N3RkVoMUIybVI5c1hUYWxSdHZyeHhFSGNrSEd4aElyckhmSDh1WVhHaFNGd3A5cVNGRTQ0UmJxa0NjSzl5dUh2UkNkOGFjTWpEUT09Cg=="
+      "url": "https://github.com/mp-lb/releases/releases/download/simplvoice-desktop-v0.1.19/simplvoice-windows-x64.exe",
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVUSThtbWYwalpwZU0veUs4OUdnQ0cyaHVHQUMzTU12S29lVHhET2Y2eFJ5WmxCaTJ1dDFFSUpURjJtVmxJbEozblNiaXpDT2tuVlMxZW5CZUpNNzlnZm9IK0VrZGluOGdFPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk3OTA0Mjc3CWZpbGU6c2ltcGx2b2ljZV8wLjEuMTlfeDY0LXNldHVwLmV4ZQl2ZXJzaW9uOjAuMS4xOQpjTEp5dEJFN0RPeHkvNy9IQXpyb1VFSlhCNGZway9va0c0T2VYWGU4aXYzVU9VR0RmNzhxUjBUUXBNNTVXUGhlZDdBYmYyZGFSSDJqTWtQNG9LUTZCZz09Cg=="
     },
     "windows-x86_64-nsis": {
-      "url": "https://github.com/mp-lb/releases/releases/download/simplvoice-desktop-v0.1.18/simplvoice-windows-x64.exe",
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVUSThtbWYwalpwZUpJTjB6NFg0SnBZVUtuMlhhWTJtczlQOU1PN2ExMVB0bXlUcFhVaStiRlA1MnJoU1lEU3lMUkR5NzR6eUVxUHJTUUNHTHhxZzlna0RUQm0waWh2REFJPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk3NTQ4MjM5CWZpbGU6c2ltcGx2b2ljZV8wLjEuMThfeDY0LXNldHVwLmV4ZQl2ZXJzaW9uOjAuMS4xOApDeEQ0WmNoOE53Q1N3RkVoMUIybVI5c1hUYWxSdHZyeHhFSGNrSEd4aElyckhmSDh1WVhHaFNGd3A5cVNGRTQ0UmJxa0NjSzl5dUh2UkNkOGFjTWpEUT09Cg=="
+      "url": "https://github.com/mp-lb/releases/releases/download/simplvoice-desktop-v0.1.19/simplvoice-windows-x64.exe",
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVUSThtbWYwalpwZU0veUs4OUdnQ0cyaHVHQUMzTU12S29lVHhET2Y2eFJ5WmxCaTJ1dDFFSUpURjJtVmxJbEozblNiaXpDT2tuVlMxZW5CZUpNNzlnZm9IK0VrZGluOGdFPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk3OTA0Mjc3CWZpbGU6c2ltcGx2b2ljZV8wLjEuMTlfeDY0LXNldHVwLmV4ZQl2ZXJzaW9uOjAuMS4xOQpjTEp5dEJFN0RPeHkvNy9IQXpyb1VFSlhCNGZway9va0c0T2VYWGU4aXYzVU9VR0RmNzhxUjBUUXBNNTVXUGhlZDdBYmYyZGFSSDJqTWtQNG9LUTZCZz09Cg=="
     }
   }
 }
