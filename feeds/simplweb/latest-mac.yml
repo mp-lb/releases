@@ -1,17 +1,17 @@
-version: 0.1.18
+version: 0.1.19
 files:
-- url: https://github.com/mp-lb/releases/releases/download/simplweb-desktop-v0.1.18/simplweb-x64.zip
-  sha512: ghbbUpg7zkye4u6z2S2ISU8kjenZavJ7nFnKIy75OYX/lysfsGRvMFhP9qhneBgxjbL/QowJYo1Prf6ugaBgBw==
-  size: 123925168
-- url: https://github.com/mp-lb/releases/releases/download/simplweb-desktop-v0.1.18/simplweb-arm64.zip
-  sha512: 25XnnPvrq/NndJ6tCrCSEJ5APlxAuBTLxrkNVfkXyb3DDiqM5TnvIU9yWgc3JLZuXr6viug7Le++w2BVSETQwA==
-  size: 116642368
-- url: https://github.com/mp-lb/releases/releases/download/simplweb-desktop-v0.1.18/simplweb-x64.dmg
-  sha512: uHTd05fl9Oy09M9q+S9S9vzvekPhylJ/Kp8X78/87Tc/BRQLAKns1ihGI7NeMd2gMjbzR0P5XABtoLWhubiALg==
-  size: 127904914
-- url: https://github.com/mp-lb/releases/releases/download/simplweb-desktop-v0.1.18/simplweb-arm64.dmg
-  sha512: IFW4qmj4xnjl8ZJO1tiGm1LbgeEXa3JRtiyt4KFD6yf85Xt0Om+Y17Y8Fo+gvXtCqb3FCb3mhIDXS/VK/0Xn/g==
-  size: 120607233
-path: https://github.com/mp-lb/releases/releases/download/simplweb-desktop-v0.1.18/simplweb-x64.zip
-sha512: ghbbUpg7zkye4u6z2S2ISU8kjenZavJ7nFnKIy75OYX/lysfsGRvMFhP9qhneBgxjbL/QowJYo1Prf6ugaBgBw==
-releaseDate: '2026-12-17T23:00:32.027Z'
+- url: https://github.com/mp-lb/releases/releases/download/simplweb-desktop-v0.1.19/simplweb-x64.zip
+  sha512: DNkKviWglsHnd5J8VavakzQ9hXpfa0cpthDLfEcleg2605b45fuI79sqnCzVuevGwuLSOd4bqifmyQrAXeGvPg==
+  size: 123925253
+- url: https://github.com/mp-lb/releases/releases/download/simplweb-desktop-v0.1.19/simplweb-arm64.zip
+  sha512: l4UA3ZLx8T1ceMeisZaQfm3MNpR21zirFrMm8ZCm62c2KcZE0cfNXmH/vkVuC0rB4QCVSuTZ2IwM6XEzrz6kzA==
+  size: 116642328
+- url: https://github.com/mp-lb/releases/releases/download/simplweb-desktop-v0.1.19/simplweb-x64.dmg
+  sha512: D9f/1O0Gjs5g0AgWetCT+CTtL+UwD6P3ubtHHDBIkCjG4V/pc6UhxZDW5qEzYXySGbQJwY5ew1N4z+OFdQ1DUg==
+  size: 127913946
+- url: https://github.com/mp-lb/releases/releases/download/simplweb-desktop-v0.1.19/simplweb-arm64.dmg
+  sha512: 2md5u1Qsp5o9Ksz7bZp2tq0br1N+3NQWCImqH4Qj4V/SUFuOXa3mQaGNmyF4rMOuHHzGVbGhqBFzdWd9Hs3MAg==
+  size: 120602737
+path: https://github.com/mp-lb/releases/releases/download/simplweb-desktop-v0.1.19/simplweb-x64.zip
+sha512: DNkKviWglsHnd5J8VavakzQ9hXpfa0cpthDLfEcleg2605b45fuI79sqnCzVuevGwuLSOd4bqifmyQrAXeGvPg==
+releaseDate: '2026-12-23T10:04:07.824Z'
