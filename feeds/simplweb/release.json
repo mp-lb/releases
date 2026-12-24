@@ -1,21 +1,21 @@
 {
   "assets": {
-    "latest-linux-arm64.yml": "https://github.com/mp-lb/releases/releases/download/simplweb-desktop-v0.1.25/latest-linux-arm64.yml",
-    "latest-linux.yml": "https://github.com/mp-lb/releases/releases/download/simplweb-desktop-v0.1.25/latest-linux.yml",
-    "latest-mac.yml": "https://github.com/mp-lb/releases/releases/download/simplweb-desktop-v0.1.25/latest-mac.yml",
-    "simplweb-arm64.dmg": "https://github.com/mp-lb/releases/releases/download/simplweb-desktop-v0.1.25/simplweb-arm64.dmg",
-    "simplweb-arm64.zip": "https://github.com/mp-lb/releases/releases/download/simplweb-desktop-v0.1.25/simplweb-arm64.zip",
-    "simplweb-linux-aarch64.AppImage": "https://github.com/mp-lb/releases/releases/download/simplweb-desktop-v0.1.25/simplweb-linux-aarch64.AppImage",
-    "simplweb-linux-aarch64.rpm": "https://github.com/mp-lb/releases/releases/download/simplweb-desktop-v0.1.25/simplweb-linux-aarch64.rpm",
-    "simplweb-linux-amd64.deb": "https://github.com/mp-lb/releases/releases/download/simplweb-desktop-v0.1.25/simplweb-linux-amd64.deb",
-    "simplweb-linux-arm64.deb": "https://github.com/mp-lb/releases/releases/download/simplweb-desktop-v0.1.25/simplweb-linux-arm64.deb",
-    "simplweb-linux-x86_64.AppImage": "https://github.com/mp-lb/releases/releases/download/simplweb-desktop-v0.1.25/simplweb-linux-x86_64.AppImage",
-    "simplweb-linux-x86_64.rpm": "https://github.com/mp-lb/releases/releases/download/simplweb-desktop-v0.1.25/simplweb-linux-x86_64.rpm",
-    "simplweb-windows-x64.exe": "https://github.com/mp-lb/releases/releases/download/simplweb-desktop-v0.1.25/simplweb-windows-x64.exe",
-    "simplweb-x64.dmg": "https://github.com/mp-lb/releases/releases/download/simplweb-desktop-v0.1.25/simplweb-x64.dmg",
-    "simplweb-x64.zip": "https://github.com/mp-lb/releases/releases/download/simplweb-desktop-v0.1.25/simplweb-x64.zip"
+    "latest-linux-arm64.yml": "https://github.com/mp-lb/releases/releases/download/simplweb-desktop-v0.1.26/latest-linux-arm64.yml",
+    "latest-linux.yml": "https://github.com/mp-lb/releases/releases/download/simplweb-desktop-v0.1.26/latest-linux.yml",
+    "latest-mac.yml": "https://github.com/mp-lb/releases/releases/download/simplweb-desktop-v0.1.26/latest-mac.yml",
+    "simplweb-arm64.dmg": "https://github.com/mp-lb/releases/releases/download/simplweb-desktop-v0.1.26/simplweb-arm64.dmg",
+    "simplweb-arm64.zip": "https://github.com/mp-lb/releases/releases/download/simplweb-desktop-v0.1.26/simplweb-arm64.zip",
+    "simplweb-linux-aarch64.AppImage": "https://github.com/mp-lb/releases/releases/download/simplweb-desktop-v0.1.26/simplweb-linux-aarch64.AppImage",
+    "simplweb-linux-aarch64.rpm": "https://github.com/mp-lb/releases/releases/download/simplweb-desktop-v0.1.26/simplweb-linux-aarch64.rpm",
+    "simplweb-linux-amd64.deb": "https://github.com/mp-lb/releases/releases/download/simplweb-desktop-v0.1.26/simplweb-linux-amd64.deb",
+    "simplweb-linux-arm64.deb": "https://github.com/mp-lb/releases/releases/download/simplweb-desktop-v0.1.26/simplweb-linux-arm64.deb",
+    "simplweb-linux-x86_64.AppImage": "https://github.com/mp-lb/releases/releases/download/simplweb-desktop-v0.1.26/simplweb-linux-x86_64.AppImage",
+    "simplweb-linux-x86_64.rpm": "https://github.com/mp-lb/releases/releases/download/simplweb-desktop-v0.1.26/simplweb-linux-x86_64.rpm",
+    "simplweb-windows-x64.exe": "https://github.com/mp-lb/releases/releases/download/simplweb-desktop-v0.1.26/simplweb-windows-x64.exe",
+    "simplweb-x64.dmg": "https://github.com/mp-lb/releases/releases/download/simplweb-desktop-v0.1.26/simplweb-x64.dmg",
+    "simplweb-x64.zip": "https://github.com/mp-lb/releases/releases/download/simplweb-desktop-v0.1.26/simplweb-x64.zip"
   },
-  "tag": "simplweb-desktop-v0.1.25",
-  "url": "https://github.com/mp-lb/releases/releases/tag/simplweb-desktop-v0.1.25",
-  "version": "0.1.25"
+  "tag": "simplweb-desktop-v0.1.26",
+  "url": "https://github.com/mp-lb/releases/releases/tag/simplweb-desktop-v0.1.26",
+  "version": "0.1.26"
 }
